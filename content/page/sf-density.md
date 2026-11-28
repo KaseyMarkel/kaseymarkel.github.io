@@ -83,8 +83,8 @@ div[role="main"].container .row > div[class*="col-"] {
     </div>
   </div>
 
-  <iframe class="sfd-map" id="sfd-map" src="/sf-density/map.html?embed=1" title="San Francisco density map" loading="lazy"></iframe>
-  <p class="sfd-open"><a href="/sf-density/map.html" target="_blank" rel="noopener">Open the map in its own window ↗</a></p>
+  <iframe class="sfd-map" id="sfd-map" src="/sf-density/map.html?embed=1&v=2" title="San Francisco density map" loading="lazy"></iframe>
+  <p class="sfd-open"><a href="/sf-density/map.html?v=2" target="_blank" rel="noopener">Open the map in its own window ↗</a></p>
 
   <h2>The densest squares in the US, England &amp; Wales, Spain and France</h2>
   <p class="muted">The densest squares of each size, for all four countries in one ranking or for one place at a time. Squares don&rsquo;t overlap: once a square is listed, everything overlapping it is skipped. The California list is computed on its own, so it goes deeper than California&rsquo;s rows in the US list. Click a column to sort. San Francisco rows are highlighted.</p>
@@ -229,8 +229,13 @@ div[role="main"].container .row > div[class*="col-"] {
     renderTop();
   });
 
-  fetch('/sf-density/tables.json').then(function(r){ return r.json(); }).then(function(d){
-    D = d; renderTop(); renderSummary();
+  // ?v= busts browser caches when the data format changes (bump it with tables.json); if a stale copy
+  // still arrives, refetch bypassing the cache.
+  var load = function(opts){ return fetch('/sf-density/tables.json?v=2', opts).then(function(r){ return r.json(); }); };
+  load().then(function(d){ return d.tables && d.tables.US ? d : load({cache: 'reload'}); }).then(function(d){
+    D = d;
+    try { renderTop(); } catch (e) { console.error(e); }
+    try { renderSummary(); } catch (e) { console.error(e); }
   });
 })();
 </script>
