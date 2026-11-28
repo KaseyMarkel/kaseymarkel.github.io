@@ -1,5 +1,5 @@
 ---
-title: "How dense is San Francisco, really?"
+title: "SF - Silver Medal Builders"
 socialShare: false
 ---
 
@@ -75,10 +75,12 @@ div[role="main"].container .row > div[class*="col-"] {
 <div class="sfd">
   <p><a class="sfd-back" href="/page/projects/">&larr; Projects</a></p>
   <div class="sfd-text">
-    <h1>How dense is San Francisco, really?</h1>
+    <h1>SF - Silver Medal Builders</h1>
     <div class="sfd-lede">
-      <p class="lede">San Francisco feels packed, and there&rsquo;s a claim going around that part of it is among the densest places in America. It holds up. I counted all 8.2 million 2020 Census blocks and slid squares of 1, 2, 3, 5 and 10&nbsp;km across the whole country. By homes, the area around the Tenderloin and Nob Hill is the densest in the US outside New York City at every size from 1 to 5&nbsp;km (at 10&nbsp;km, Chicago edges ahead). Its densest square kilometre holds about 25,800 homes. Only ten squares in the US have more, all of them in Manhattan. Ranking cities by each one&rsquo;s own residents, San Francisco comes second only to New York at every size from 1 to 10&nbsp;km, by homes and by people. The one exception is homes at 10&nbsp;km, where Chicago is second.</p>
-      <p>But it&rsquo;s dense in homes more than in people, and the density doesn&rsquo;t spread far. Those homes are small: about 1.5 residents each, against about 2 in Barcelona&rsquo;s densest square. SF&rsquo;s densest square kilometre has about 39,700 residents. In the four countries I checked, 78 squares beat it: 27 in New York, 44 in Barcelona, its neighbouring towns, Madrid and Valencia, and 7 in Paris. Zoom out to a 10&nbsp;km square, about the size of the city, and SF&rsquo;s best holds about 8,200 residents per km² (it&rsquo;s 98% land, so water isn&rsquo;t the excuse). London&rsquo;s best holds 12,300, Madrid&rsquo;s and Barcelona&rsquo;s about 18,900, New York&rsquo;s 19,300 and Paris&rsquo;s 21,700. Cities built out with mid-rise apartments fit two to three times as many people on the same ground.</p>
+      <p class="lede">Housing in SF is expensive, and building more housing is an obvious and smart way to help bring costs down (well, realistically, to have costs grow slower).</p>
+      <p>But is SF particularly NIMBY, or has it put in a good effort getting dense housing?</p>
+      <p>An analogy: it’s true that most men’s lives would be improved by lifting - “just get strong” is solid advice, but it hits pretty differently if you say it to someone who’s never trained vs the guy who came close to winning a strongman competition.</p>
+      <p>So: how dense is SF housing now? I vibe-coded an interactive visualization that lets you find how many houses fit within squares 1, 2, 3, 5, and 10 km to a side, and compares the findings for US, California, and a few peer countries like France, Spain, and the UK (for reasons only Claude knows, somehow this skipped Scotland, just England and Wales).</p>
       <p class="muted">The map below shows SF block by block. Switch between homes and people, and step the resolution out from single census blocks to ZIP codes. Hover or tap for numbers.</p>
     </div>
   </div>
