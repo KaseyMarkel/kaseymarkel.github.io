@@ -45,6 +45,12 @@ h1{font-family:var(--display);font-weight:600;font-size:28px;margin:0;text-wrap:
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--panel);font-weight:600}
 .seg button:focus-visible,label:focus-within{outline:2px solid var(--accent);outline-offset:2px}
 .toggle{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}
+.toggle input[type=range]{width:110px;accent-color:var(--accent)}
+#basemap{position:absolute;inset:0;pointer-events:none}
+#basemap img{position:absolute;max-width:none;user-select:none}
+.attrib{position:absolute;right:4px;bottom:3px;font-size:10.5px;color:var(--muted);background:color-mix(in srgb,var(--panel) 75%,transparent);padding:0 4px;border-radius:3px}
+.attrib a{color:inherit}
+.attrib[hidden]{display:none}
 .main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
 @media (max-width:860px){.main{grid-template-columns:1fr}}
 .mapbox{position:relative;background:var(--water);border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -100,11 +106,14 @@ ol li span{color:var(--muted)}
       </div>
     </div>
     <label class="toggle" for="labels"><input type="checkbox" id="labels" checked> Neighborhood labels</label>
+    <label class="toggle" for="streets">Street map <input type="range" id="streets" min="0" max="100" step="5" value="60" aria-label="Street map opacity"></label>
   </div>
 
   <div class="main">
     <div class="mapbox" id="mapbox">
       <canvas id="map" aria-label="Density map of San Francisco"></canvas>
+      <div id="basemap" aria-hidden="true"></div>
+      <div class="attrib" id="attrib">Streets: Esri, HERE, Garmin, © OpenStreetMap contributors</div>
       <div id="tip" role="status"></div>
     </div>
     <aside class="panel">
@@ -334,6 +343,38 @@ function wireSeg(id, key){
 }
 wireSeg("metric", "metric"); wireSeg("res", "res");
 document.getElementById("labels").addEventListener("change", e => { S.labels = e.target.checked; draw(); });
+// Street basemap: Esri light/dark gray canvas tiles + their label layer, laid over the density canvas. The canvas is a plain
+// lat/lon grid; over SF's 0.13° of latitude, Web Mercator differs from it by < 0.2%, so tiles are placed by
+// their corner coordinates. Both layers are transparent PNGs (roads; place and street labels), drawn with plain opacity.
+const LON1 = LON0 + NX*CELL/MX, LAT1 = LAT0 + NY*CELL/MY, TZ = 14;
+const isDark = () => { const t = document.documentElement.dataset.theme;
+  return t === "dark" || (t !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches); };
+const tileX = lon => (lon + 180) / 360 * 2**TZ;
+const tileY = lat => { const r = lat * Math.PI / 180; return (1 - Math.log(Math.tan(r) + 1/Math.cos(r)) / Math.PI) / 2 * 2**TZ; };
+const tileLon = x => x / 2**TZ * 360 - 180;
+const tileLat = y => { const n = Math.PI - 2*Math.PI*y / 2**TZ; return 180/Math.PI * Math.atan(Math.sinh(n)); };
+function basemap(){
+  const el = document.getElementById("basemap"), dark = isDark(), g = dark ? "Dark" : "Light";
+  let h = "";
+  for (let x = Math.floor(tileX(LON0)); x <= Math.floor(tileX(LON1)); x++)
+    for (let y = Math.floor(tileY(LAT1)); y <= Math.floor(tileY(LAT0)); y++){
+      const w = tileLon(x), e = tileLon(x+1), n = tileLat(y), s2 = tileLat(y+1);
+      const L = (w-LON0)/(LON1-LON0)*100, T = (LAT1-n)/(LAT1-LAT0)*100;
+      const W = (e-w)/(LON1-LON0)*100, H = (n-s2)/(LAT1-LAT0)*100;
+      const pos = `style="left:${L}%;top:${T}%;width:${W}%;height:${H}%"`;
+      for (const svc of ["Reference/World_Transportation", `Canvas/World_${g}_Gray_Reference`])
+        h += `<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/${svc}/MapServer/tile/${TZ}/${y}/${x}" ${pos}>`;
+    }
+  el.innerHTML = h;
+}
+function streets(){
+  const v = +document.getElementById("streets").value / 100;
+  document.getElementById("basemap").style.opacity = v;
+  document.getElementById("attrib").hidden = v === 0;
+}
+document.getElementById("streets").addEventListener("input", streets);
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", basemap);
+basemap(); streets();
 new MutationObserver(() => draw()).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => draw());
 
