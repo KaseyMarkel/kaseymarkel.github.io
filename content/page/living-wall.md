@@ -83,5 +83,15 @@ The wall has matured nicely. Here are some close-ups of the plants thriving in t
 </div>
 {{< /rawhtml >}}
 
+Here's the wall as of December 2026. The grow light now runs about 12 hours a day and gives roughly 650-1,250 FC across the wall. Every watering includes Peters Professional liquid feed, and I'm tuning the plantings so the whole wall can live on one once-a-week watering schedule. A stubborn thrips infestation was knocked out with predatory mites (*Amblyseius swirskii* and *Stratiolaelaps scimitus*).
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <img src="/img/PW14.jpg" alt="Full living wall, December 2026">
+</div>
+{{< /rawhtml >}}
+
+The list below has photos of each plant, plus a pencil-style botanical sketch of every species. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+
 {{< plant-catalog >}}
 
