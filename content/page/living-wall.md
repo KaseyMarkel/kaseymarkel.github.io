@@ -93,5 +93,7 @@ Here's the wall as of December 2026. The grow light now runs about 12 hours a da
 
 The list below has photos of each plant, plus a pencil-style botanical sketch of every species. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
 
+To see where every plant in the wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
+
 {{< plant-catalog >}}
 

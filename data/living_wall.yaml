@@ -50,11 +50,9 @@
   drawing: /img/living-wall/drawings/umbrella-short-cut.jpg
 
 - row: "Row 2"
-  common: "Croton"
-  qualifier: "(green-and-gold form)"
-  latin: "Codiaeum variegatum"
-  tags: ["ID to confirm"]
-  notes: "Not 'Joseph's coat' after all. Broad green leaves with a yellow midrib and gold speckles. Possibly a young 'Petra', which can color up orange and red in brighter light."
+  common: "Croton 'Petra'"
+  latin: "Codiaeum variegatum 'Petra'"
+  notes: "Not 'Joseph's coat' after all: it's 'Petra'. Broad green leaves with a yellow midrib and gold speckles; 'Petra' can color up orange and red in brighter light."
   photos: [/img/living-wall/croton.jpg]
   drawing: /img/living-wall/drawings/croton.jpg
 
