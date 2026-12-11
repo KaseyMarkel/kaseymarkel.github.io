@@ -127,6 +127,12 @@ div[role="main"].container {
 
   <div class="proj-section-label">The World of Bits</div>
   <div class="proj-grid">
+    <a class="proj-card" href="/yeast-counterfactual/">
+      <div class="proj-icon">🧫</div>
+      <h3>What Each Protein Should Have Been</h3>
+      <p>Knock out one of 4,699 yeast genes and hundreds of proteins shift. A model predicts each protein from the rest of the cell, leaving only the changes the cell doesn&rsquo;t explain. Click any knockout or protein to explore.</p>
+      <div class="proj-tags"><span class="proj-tag t-play">Interactive</span><span class="proj-tag t-new">New</span></div>
+    </a>
     <a class="proj-card" href="/page/sf-density/">
       <div class="proj-icon">🏙️</div>
       <h3>SF - Silver Medal Builders</h3>
