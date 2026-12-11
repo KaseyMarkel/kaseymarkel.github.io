@@ -1,7 +1,8 @@
 {{- /* Living-wall plant catalog. Reads data/living_wall.yaml and renders a
        click-to-expand list of plant cards, grouped by row. Each card supports
-       a long note and any number of photos. Click a photo for an in-page
-       lightbox (no new tab). */ -}}
+       a long note, any number of photos and an optional pencil-style drawing
+       (drawn by Claude). Click a photo or drawing for an in-page lightbox
+       (no new tab). */ -}}
 <style>
 .lw-catalog { border:1px solid #c9d3c2; border-radius:12px; margin:34px 0; background:#f7f9f4; overflow:hidden; }
 .lw-catalog > summary {
@@ -33,6 +34,11 @@
   display:flex; align-items:center; justify-content:center; color:#5a7a52; }
 .lw-ph svg { width:54px; height:54px; opacity:.55; }
 
+.lw-drawing { flex:0 0 auto; margin:0; }
+.lw-drawing img { height:210px; width:auto; border-radius:6px; border:1px solid #e4ebde; display:block; background:#f8f5ec; }
+.lw-drawing figcaption { font-family:"Helvetica Neue",system-ui,sans-serif; font-size:10px; letter-spacing:0.12em;
+  text-transform:uppercase; color:#8a9a82; margin-top:5px; text-align:center; }
+
 .lw-text { flex:1; min-width:0; }
 .lw-common { font-family:'Lora',serif; font-size:21px; line-height:1.2; color:#1f3b2c; }
 .lw-qual { font-size:14px; color:#54684c; }
@@ -63,6 +69,8 @@
   .lw-photos { width:100%; }
   .lw-photos img { height:auto; width:100%; }
   .lw-ph { width:100%; height:240px; }
+  .lw-drawing { align-self:center; }
+  .lw-drawing img { height:auto; width:100%; max-width:300px; }
 }
 @media (prefers-reduced-motion:reduce) {
   .lw-card.firefly .lw-ph svg { animation:none; }
@@ -88,6 +96,9 @@
             <div class="lw-ph"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7 6 4 9 4 14a8 8 0 0016 0c0-5-3-8-8-12z"/></svg></div>
           {{- end }}
         </div>
+        {{- with $p.drawing }}
+        <figure class="lw-drawing"><a class="lw-shot" href="{{ . }}"><img src="{{ . }}" alt="Pencil sketch of {{ $p.common }}" loading="lazy"></a><figcaption>Sketch by Claude</figcaption></figure>
+        {{- end }}
         <div class="lw-text">
           <div class="lw-common">{{ $p.common }}{{ with $p.qualifier }} <span class="lw-qual">{{ . }}</span>{{ end }}</div>
           {{- with $p.latin }}<div class="lw-latin">{{ . }}</div>{{ end }}
