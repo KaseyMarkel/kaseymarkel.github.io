@@ -127,6 +127,12 @@ div[role="main"].container {
 
   <div class="proj-section-label">The World of Bits</div>
   <div class="proj-grid">
+    <a class="proj-card" href="/sightsinger/">
+      <div class="proj-icon">🎶</div>
+      <h3>Sightsinger</h3>
+      <p>Karaoke read from a real staff. Up to three singers each take a part and a mic, and live pitch tracking scores every note, Rock Band style. Comes with a three-part round and a three-part Amazing Grace.</p>
+      <div class="proj-tags"><span class="proj-tag t-play">Interactive</span><span class="proj-tag t-new">New</span></div>
+    </a>
     <a class="proj-card" href="/yeast-counterfactual/">
       <div class="proj-icon">🧫</div>
       <h3>What Each Protein Should Have Been</h3>
