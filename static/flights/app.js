@@ -1,5 +1,6 @@
 /* Captured Territory — UI + map rendering. Data logic lives in pipeline.js (CT). */
 'use strict';
+const FERRULE_PAD_PX = 0;  // reserved gutter for the legend rail
 
 /* ===================================================================== MAP */
 const map = L.map('map', { preferCanvas: true, zoomControl: true, worldCopyJump: true })
