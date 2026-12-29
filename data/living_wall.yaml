@@ -74,7 +74,7 @@
   common: "Polka Dot Begonia"
   latin: "Begonia maculata"
   notes: "Silver-spotted angel-wing leaves, red undersides."
-  photos: [/img/living-wall/plant2.jpg]
+  photos: [/img/living-wall/plant2.jpg, /img/living-wall/polka-dot-begonia-flower.jpg]
   drawing: /img/living-wall/drawings/polka-dot-begonia.jpg
 
 - row: "Row 3"
@@ -121,7 +121,7 @@
   drawing: /img/living-wall/drawings/tradescantia-nanouk.jpg
 
 - row: "Row 3"
-  common: "Wandering dude"
+  common: "Tradescantia zebrina"
   latin: "Tradescantia zebrina"
   notes: "The regular silver-striped wandering dude, here in flower (Dec 2026)."
   photos: [/img/living-wall/tradescantia-zebrina-flower.jpg]
@@ -147,13 +147,13 @@
   common: "Purple Shamrock"
   latin: "Oxalis triangularis"
   notes: "Deep purple, three triangular leaflets."
-  photos: [/img/living-wall/plant20.jpg]
+  photos: [/img/living-wall/plant20.jpg, /img/living-wall/purple-shamrock-flower.jpg]
   drawing: /img/living-wall/drawings/purple-shamrock.jpg
 
 - row: "Row 5"
-  common: "Oyster Plant & unknown tradescantia"
+  common: "Tradescantia oyster"
   latin: "Tradescantia spathacea"
-  notes: "Moses-in-the-cradle — the longer, blade-like Tradescantia. This has been with the wall since the beginning. Faced with very low light for the first ~8 months, it declined rapidly, leaving some space in its pot for other plants. Since getting grow lights, it's started growing well, and I'm now even starting to propagate it back into the pot. In the remaining space, I've planted a small-leaved variety that I've yet to properly identify."
+  notes: "Moses-in-the-cradle — the longer, blade-like Tradescantia. This has been with the wall since the beginning. Faced with very low light for the first ~8 months, it declined rapidly, leaving some space in its pot for other plants. Since getting grow lights, it's started growing well, and I'm now even starting to propagate it back into the pot. In the remaining space, I've planted a small-leaved variety that I'm pretty confident is Tradescantia 'Nanouk'."
   photos: [/img/living-wall/oyster-plant.jpg]
   drawing: /img/living-wall/drawings/oyster-plant.jpg
 
@@ -176,8 +176,8 @@
 - row: "Row 6"
   common: "Bird's Nest Fern"
   latin: "Asplenium nidus"
-  notes: "Glossy, ripple-edged fronds in a rosette."
-  photos: []
+  notes: "Glossy, ripple-edged fronds in a rosette. First photo is from early on, second is Dec 2026."
+  photos: [/img/living-wall/birds-nest-fern-early.jpg, /img/living-wall/birds-nest-fern.jpg]
   drawing: /img/living-wall/drawings/birds-nest-fern.jpg
 
 - row: "Row 6"
