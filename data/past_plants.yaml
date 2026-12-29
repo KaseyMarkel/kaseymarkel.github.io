@@ -1,0 +1,25 @@
+# Plants I no longer have — third table on /page/living-wall/. Same fields as
+# living_wall.yaml (minus `row`), plus `death`: how it died and the conditions
+# it was growing in.
+
+- common: "Firefly Petunia"
+  latin: "Petunia 'Firefly' · Light Bio"
+  tags: ["Bioluminescent"]
+  firefly: true
+  notes: "The glowing centerpiece of the top row. Second photo: glowing in the dark."
+  death: "I think it was growing great but just eventually senesced; it's an annual. I tried propagating it but couldn't succeed."
+  photos: [/img/living-wall/plant25.jpg, /img/living-wall/firefly-petunia-glowing.jpg]
+  drawing: /img/living-wall/drawings/firefly-petunia.jpg
+
+- common: "Kalanchoe"
+  latin: "Kalanchoe blossfeldiana"
+  tags: ["ID to confirm"]
+  notes: "Succulent with red flowers, from Home Depot."
+  death: "I believe it was not getting nearly enough light. Towards the tail end of its life I think it was getting the full 1,000 FC, but earlier on it was more like 250 FC. I think it just wants some actual sunlight: I've seen some very happy ones outdoors. My best guess is that it demands at least several thousand FC to stay happy and healthy."
+  photos: [/img/living-wall/kalanchoe.jpg]
+
+- common: "Purple Passion"
+  latin: "Gynura aurantiaca"
+  notes: "Added June 2026. Adaxial leaf surfaces are green with purple trichomes, which makes for a cool optical effect depending on the angle of incidence looking at the leaf."
+  death: "Died relatively fast. It was in a small pot that was kind of hanging, suspended in the wall, and it just dehydrated. I couldn't recover it. I think I was traveling at the time."
+  photos: [/img/living-wall/plant21.jpg]

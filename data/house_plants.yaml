@@ -1,0 +1,7 @@
+# House plants that are not in the living wall — second table on
+# /page/living-wall/. Same fields as living_wall.yaml (minus `row`).
+
+- common: "White Fittonia"
+  latin: "Fittonia albivenis"
+  notes: "Nerve plant with white-veined leaves, growing in its own pot."
+  photos: [/img/living-wall/white-fittonia.jpg]

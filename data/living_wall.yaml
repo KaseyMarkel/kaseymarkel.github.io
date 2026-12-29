@@ -1,5 +1,6 @@
-# Living-wall plant catalog — renders as cards in the "List of plants"
-# expandable section on /page/living-wall/.
+# Plants in the living wall now — renders as cards in the first of the three
+# expandable tables on /page/living-wall/. The other two tables read
+# data/house_plants.yaml (not in the wall) and data/past_plants.yaml (gone).
 #
 # To add photos: drop files in static/img/living-wall/ and list their paths
 #   under `photos:` (as many as you like). Example:
@@ -35,12 +36,11 @@
   drawing: /img/living-wall/drawings/maidenhair.jpg
 
 - row: "Bottom row"
-  common: '"Oval Fern"'
-  latin: "Unidentified fern"
-  tags: ["ID to confirm"]
-  notes: "My placeholder name — small ovate leaflets."
+  common: "Button Fern"
+  latin: "Pellaea rotundifolia"
+  notes: "Small, round to oval leaflets on wiry stems. Listed as \"oval fern\" until I identified it in Dec 2026."
   photos: [/img/living-wall/plant4.jpg]
-  drawing: /img/living-wall/drawings/oval-fern.jpg
+  drawing: /img/living-wall/drawings/button-fern.jpg
 
 - row: "Bottom row"
   common: "Umbrella plant"
@@ -196,12 +196,3 @@
   notes: "New addition, Dec 2026. Green leaves heavily splashed and veined with hot pink, tucked just under the top board. Looks like one of the red Aglaonema hybrids such as 'Red Valentine' rather than a Dieffenbachia."
   photos: [/img/living-wall/aglaonema.jpg]
   drawing: /img/living-wall/drawings/red-aglaonema.jpg
-
-- row: "Top — center"
-  common: "Firefly Petunia"
-  latin: "Petunia 'Firefly' · Light Bio"
-  tags: ["Bioluminescent"]
-  firefly: true
-  notes: "The glowing centerpiece. The rest of the top row repeats other species on this list."
-  photos: [/img/living-wall/plant25.jpg]
-  drawing: /img/living-wall/drawings/firefly-petunia.jpg

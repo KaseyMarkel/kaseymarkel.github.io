@@ -1,5 +1,5 @@
-{{- /* Living-wall plant catalog. Reads data/living_wall.yaml and renders a
-       click-to-expand list of plant cards, sorted alphabetically by common name. Each card supports
+{{- /* Plant catalog. Reads data/living_wall.yaml, house_plants.yaml and
+       past_plants.yaml and renders each as a click-to-expand list of plant cards, sorted alphabetically by common name. Each card supports
        a long note, any number of photos and an optional pencil-style drawing
        (drawn by Claude). Click a photo or drawing for an in-page lightbox
        (no new tab). */ -}}
@@ -43,6 +43,10 @@
   letter-spacing:0.12em; text-transform:uppercase; color:#5a7a52; border:1px solid #c9d3c2;
   border-radius:999px; padding:2px 9px; margin:8px 6px 0 0; white-space:nowrap; }
 .lw-note { font-size:16px; line-height:1.6; color:#3a5042; margin-top:10px; max-width:62ch; }
+.lw-death { font-family:'Lora',serif; font-size:15px; line-height:1.6; color:#33473a; margin-top:12px;
+  padding-left:12px; border-left:3px solid #b9a58c; }
+.lw-death b { display:block; font-family:"Helvetica Neue",system-ui,sans-serif; font-size:11px; font-weight:600;
+  letter-spacing:0.12em; text-transform:uppercase; color:#8a7355; margin-bottom:3px; }
 
 .lw-card.firefly { background:rgba(143,224,74,0.07); border-radius:8px; padding-left:14px; padding-right:14px; }
 .lw-card.firefly .lw-ph { background:radial-gradient(circle at 50% 45%,#1f3b2c,#0c1a12); border-color:#3a5a2a; }
@@ -73,12 +77,18 @@
 }
 </style>
 
-<details class="lw-catalog">
-  <summary><span>List of plants</span><span class="lw-count">{{ len .Site.Data.living_wall }} plants</span></summary>
+{{- $tables := slice
+  (dict "id" "wall-plants" "title" "In the living wall now" "plants" .Site.Data.living_wall)
+  (dict "id" "house-plants" "title" "House plants outside the wall" "plants" .Site.Data.house_plants)
+  (dict "id" "past-plants" "title" "Past plants" "plants" .Site.Data.past_plants)
+-}}
+{{- range $tables }}
+<details class="lw-catalog" id="{{ .id }}">
+  <summary><span>{{ .title }}</span><span class="lw-count">{{ len .plants }} plant{{ if ne (len .plants) 1 }}s{{ end }}</span></summary>
   <div class="lw-body">
     {{- /* Sort key ignores case and punctuation, so "Oval Fern" files under O. */ -}}
     {{- $items := slice -}}
-    {{- range .Site.Data.living_wall -}}
+    {{- range .plants -}}
       {{- $key := printf "%s %s" .common (.qualifier | default "") | lower | replaceRE `[^a-z0-9 ]` "" -}}
       {{- $items = $items | append (dict "key" $key "plant" .) -}}
     {{- end -}}
@@ -102,11 +112,13 @@
           {{- with $p.latin }}<div class="lw-latin">{{ . }}</div>{{ end }}
           {{- range $p.tags }}<span class="lw-tag">{{ . }}</span>{{ end }}
           {{- with $p.notes }}<div class="lw-note">{{ . }}</div>{{ end }}
+          {{- with $p.death }}<div class="lw-death"><b>Cause of death</b>{{ . }}</div>{{ end }}
         </div>
       </div>
     {{- end }}
   </div>
 </details>
+{{- end }}
 
 <script>
 (function () {
