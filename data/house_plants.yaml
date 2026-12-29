@@ -1,4 +1,4 @@
-# House plants that are not in the living wall — second table on
+# Houseplants that are not in the living wall — second table on
 # /page/living-wall/. Same fields as living_wall.yaml (minus `row`).
 
 - common: "White Fittonia"
@@ -6,6 +6,8 @@
   notes: "Nerve plant with white-veined leaves, growing in its own pot."
   photos: [/img/living-wall/white-fittonia.jpg]
   drawing: /img/living-wall/drawings/white-fittonia.jpg
+  growing: |
+    Fairly delicate on moisture: don't let it get below 2 out of 10. It's currently getting maybe 150 FC, and it seems to be growing fairly happily with that amount.
 
 - common: "Hometree"
   qualifier: "(umbrella tree)"
@@ -14,6 +16,10 @@
   notes: "The umbrella tree that is not in the living wall, and one of relatively few of my plants with a name of its own."
   photos: [/img/living-wall/hometree.jpg]
   drawing: /img/living-wall/drawings/hometree.jpg
+  growing: |
+    I just like this one a lot. It's maybe the most expensive plant I ever bought, I think like $70 from a nice houseplant store, but I love that it is really nicely shaped into a tree, and you can just grab it by the trunk.
+
+    It's about the same size it was when I bought it like 3 years ago, but it puts out new leaves and loses them periodically. I think it is getting less light than it would like: something like 40 FC most of the time in my old house, and maybe 60 FC now. When it gets brighter light, like in summer or when it has a bright lamp next to it, it puts out more. It generally puts out a whole flush of new leaves everywhere all at once and then pauses for a while.
 
 - common: "Orchid"
   latin: "Phalaenopsis hybrid"
@@ -21,11 +27,14 @@
   notes: "Lives on the shelf under the living wall."
   photos: [/img/living-wall/orchid.jpg]
   drawing: /img/living-wall/drawings/orchid.jpg
+  growing: |
+    I've had this forever, and it was only shrinking and losing leaves. I bought it when it was flowering, of course. It now seems like it might be putting out a new floral stalk, which would be my first time getting an orchid to flower, so I'm excited to maybe add photos of that.
 
 - common: "Red Fittonia"
   latin: "Fittonia albivenis (Verschaffeltii Group)"
-  notes: "The pink-veined version of the white Fittonia. First photo: sharing a planter with a Boston fern and a white Fittonia. Second photo: propagated plants."
+  notes: "The pink-veined version of the white Fittonia."
   photos: [/img/living-wall/red-fittonia.jpg, /img/living-wall/red-fittonia-propagation.jpg]
+  captions: ["Sharing a planter with a Boston fern and a white Fittonia", "Propagated plants"]
   drawing: /img/living-wall/drawings/red-fittonia.jpg
 
 - common: "Callisia"
@@ -34,24 +43,36 @@
   notes: "A dense, trailing mat of small striped green and pink leaves. Probably 'Rosato'; 'Bianca' looks similar, and both are sometimes sold as 'Pink Lady'."
   photos: [/img/living-wall/callisia.jpg]
   drawing: /img/living-wall/drawings/callisia.jpg
+  growing: |
+    New, and I don't know a lot about it. It lives in my shower. It used to be a lot more purple and has gotten a lot more green, even though it's in a south-facing frosted window and gets direct sun for at least a couple of hours every day.
 
 - common: "Ctenanthe"
   latin: "Ctenanthe setosa 'Grey Star'"
   notes: "Silvery leaves with dark veins and purple undersides."
   photos: [/img/living-wall/ctenanthe.jpg, /img/living-wall/ctenanthe-detail.jpg]
   drawing: /img/living-wall/drawings/ctenanthe.jpg
+  growing: |
+    A beautiful big plant that I got from a friend. It hasn't really changed too much in that time: it loses some leaves and gains some leaves, but seems about mature for its pot size. It kind of wants to spread indefinitely, so it's a little bit hard to keep contained. Some things that help are top-dressing the soil, supporting the petioles with wire wraps, and keeping it from getting too dry.
+
+    The old leaves have some kind of crystal on the abaxial surface. At first I thought it was some kind of bug, but I think it's just crystals that form at pores there. I wipe those off periodically to keep it looking pretty. Like the rattlesnake plant, it puts its leaves up to go to sleep and brings them down in the morning.
 
 - common: "Dracaena"
   latin: "Dracaena marginata 'Sunray'"
   notes: "Tufts of narrow yellow-striped leaves on bare, woody stems."
   photos: [/img/living-wall/dracaena.jpg, /img/living-wall/dracaena-detail.jpg]
   drawing: /img/living-wall/drawings/dracaena.jpg
+  growing: |
+    One of my oldest houseplants; I've had it for probably 4 years at this point. I initially had 3 of these in one big pot and lost 2, I think because they were getting nowhere near enough light. It is very happy right near a north-facing window and is finally starting to grow fairly rapidly.
+
+    It drinks a ton of water. I've repeatedly upsized the pot and added more vermiculite to increase the soil's water-holding capacity, but it's still a little bit hard to keep it going on just once-a-week watering.
 
 - common: "Network Calathea"
   latin: "Goeppertia kegeljanii"
   notes: "Leaves covered in a fine grid of yellow-green lines."
   photos: [/img/living-wall/network-calathea.jpg, /img/living-wall/network-calathea-detail.jpg]
   drawing: /img/living-wall/drawings/network-calathea.jpg
+  growing: |
+    Relatively new, and half belongs to my wife. It's putting out new leaves even though it's in relatively dim light, about 100 FC, so it seems happy enough with that.
 
 - common: "Palm"
   latin: "Chamaedorea sp."
@@ -59,15 +80,23 @@
   notes: "A small clumping palm with several slim stems. Probably a bamboo palm (Chamaedorea seifrizii)."
   photos: [/img/living-wall/palm.jpg, /img/living-wall/palm-detail.jpg]
   drawing: /img/living-wall/drawings/palm.jpg
+  growing: |
+    It looks kind of similar to how it always has. I tried putting it in the living wall, and it hated being sideways. I've been trying to get it symmetrical and happy in a pot again for months, and I think it's roughly fixed.
 
 - common: "Rattlesnake Plant"
   latin: "Goeppertia insignis"
   notes: "Long wavy leaves with dark spots on top and purple undersides."
   photos: [/img/living-wall/rattlesnake-plant.jpg, /img/living-wall/rattlesnake-plant-detail.jpg]
   drawing: /img/living-wall/drawings/rattlesnake-plant.jpg
+  growing: |
+    I let this one get too dry sometimes. I think it doesn't want to be lower than a 2 or 3 out of 10; when I let that happen I lose leaves, and the other leaves get kind of dry spots. It is putting out new leaves, and it's about the same size as when I got it, so I think it's just at maximum size for the pot, and probably pretty root-bound.
+
+    It has the very cute property of putting its leaves up to go to sleep and then bringing them down in the morning. The Ctenanthe also does this.
 
 - common: "Watermelon Peperomia"
   latin: "Peperomia argyreia"
   notes: "Striped like a watermelon rind, growing in a small glass terrarium."
   photos: [/img/living-wall/watermelon-peperomia.jpg]
   drawing: /img/living-wall/drawings/watermelon-peperomia.jpg
+  growing: |
+    Partially my wife's plant, and I don't have too much detail on this. It hasn't really grown that much under our care. I think we're kind of just keeping it in stasis.

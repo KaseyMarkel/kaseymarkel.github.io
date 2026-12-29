@@ -8,6 +8,8 @@
 #       - /img/living-wall/pothos-overview.jpg
 #       - /img/living-wall/pothos-leaf-detail.jpg
 # `notes` can be as long as you want. `qualifier` and `tags` are optional.
+# `captions` is optional: one per photo, in the same order ("" for none).
+# `growing` fills the growing-notes column; blank lines separate paragraphs.
 # `drawing` is the pencil-style sketch shown next to the photos, a file in
 #   static/img/living-wall/drawings/. The sketches were drawn by Claude.
 # Displayed alphabetically by `common`, whatever the order in this file.
@@ -15,9 +17,11 @@
 
 - row: "Bottom row"
   common: "Pothos"
+  qualifier: "(golden)"
   latin: "Epipremnum aureum"
-  notes: "Trailing vine, glossy heart-shaped leaves. Second photo: a big mature leaf, Dec 2026. Third photo: the new pothos queen, later the same month."
+  notes: "Trailing vine, glossy heart-shaped leaves. I think this is a golden pothos."
   photos: [/img/living-wall/plant1.jpg, /img/living-wall/pothos-mature-leaf.jpg, /img/living-wall/pothos-queen.jpg]
+  captions: ["", "A big mature leaf, Dec 2026", "The new pothos queen, Dec 2026"]
   drawing: /img/living-wall/drawings/pothos.jpg
 
 - row: "Bottom row"
@@ -25,8 +29,10 @@
   qualifier: "(long petioles)"
   latin: "Schefflera actinophylla"
   notes: "The tall-stemmed one with stretched leaf stalks."
-  photos: [/img/living-wall/plant26.jpg]
+  photos: [/img/living-wall/plant26.jpg, /img/living-wall/umbrella-tree.jpg]
   drawing: /img/living-wall/drawings/umbrella-long.jpg
+  growing: |
+    I don't have too much to say about this plant. It's at the bottom of the wall, and I keep it wet. I've tried propping it, but with little success. It really likes being trimmed pretty aggressively.
 
 - row: "Bottom row"
   common: "Maidenhair Fern"
@@ -34,6 +40,12 @@
   notes: "Delicate fan-shaped fronds on dark wiry stems."
   photos: [/img/living-wall/plant3.jpg]
   drawing: /img/living-wall/drawings/maidenhair.jpg
+  growing: |
+    A relatively new addition. I bought it after the button fern had basically died, and it sits next to the button fern in an added-on pocket. I think it has gotten too dry once or twice and lost some fronds, so I added a whole bunch of vermiculite to the root area to try to keep it wet. I usually water it midweek at least once, or at least investigate, and I try to never let its soil moisture go below 4 out of 10.
+
+    It's putting out a lot of new fronds, but also losing a lot of fronds. I think it loses fronds when the average light hitting the frond is under something like 50 FC. It's still in the process of growing into the living wall, going from a plant that I just shoved in there to a plant that is shaped around the other plants, and I think overall it's doing nicely.
+
+    Something I'm pretty excited about: there are sori on the bottom of the leaves. I put one into a closed Ziploc bag with wet sphagnum moss, and I think I successfully produced some young gametophytes. They seem healthy under a microscope at 60x, and I've just recently tried moving some of those tiny, tiny plantlets into my drip wall and some into the moss cubes.
 
 - row: "Bottom row"
   common: "Button Fern"
@@ -46,9 +58,14 @@
   common: "Umbrella plant"
   qualifier: "(short petioles)"
   latin: "Schefflera arboricola"
-  notes: "Same family, more compact leaf stalks. Since cut back to a bare stem, which is now pushing out new short-stalked shoots (second and third photos, Dec 2026)."
+  notes: "Same family, more compact leaf stalks. Since cut back to a bare stem, which is now pushing out new short-stalked shoots."
   photos: [/img/living-wall/plant5.jpg, /img/living-wall/umbrella-short-cut-back.jpg, /img/living-wall/umbrella-short-new-shoots.jpg]
+  captions: ["", "Cut back to a bare stem, Dec 2026", "New shoots, Dec 2026"]
   drawing: /img/living-wall/drawings/umbrella-short-cut.jpg
+  growing: |
+    I have two of these, one that's been in the living wall forever and one that was a gift about 16 months ago. Both of them have this issue where the new leaves are aborted a surprisingly large fraction of the time, and old leaves get deformed and rot off. I haven't really solved this. I think it's probably pathogenic in nature: I've looked really carefully for insects and can't seem to find anything.
+
+    It seems to be doing all right now. This explains why it's fairly aggressively trimmed and getting new leaves in.
 
 - row: "Row 2"
   common: "Croton 'Petra'"
@@ -56,6 +73,8 @@
   notes: "Broad green leaves with a yellow midrib and gold speckles; 'Petra' can color up orange and red in brighter light."
   photos: [/img/living-wall/croton.jpg]
   drawing: /img/living-wall/drawings/croton.jpg
+  growing: |
+    It used to be a lot redder, and it lost a lot of leaves in the early days when I had very dim lighting. It's been able to put out its last maybe 4 or 5 leaves since I got it up to around 300 FC with its grow light. I recently cut off its apical meristem with the goal of getting it to branch. We'll see if that works.
 
 - row: "Row 2"
   common: "Silver Brake Fern"
@@ -63,6 +82,8 @@
   notes: "White/silver stripe down each frond center."
   photos: [/img/living-wall/plant6.jpg]
   drawing: /img/living-wall/drawings/silver-brake-fern.jpg
+  growing: |
+    Also relatively new, and I don't know a ton about it. I will say that its petioles get unreasonably long if the leaves aren't getting light, so I'm still trying to get this shaped better. I recently trimmed a ton in this corner so that its leaves can get light and be happy without being ridiculously far out from the wall.
 
 - row: "Row 2"
   common: "Spider Plant"
@@ -70,20 +91,38 @@
   notes: "Arching striped leaves; throws plantlets."
   photos: [/img/living-wall/plant7.jpg]
   drawing: /img/living-wall/drawings/spider-plant.jpg
+  growing: |
+    I've had this one for a very long time. It has flowered a couple of times, but it's never really been thriving, I think due to contamination in the water. It seemed fine in low light and it seemed fine in high light. I've had a few of these in windows in the past, and they do seem to like the high light.
 
 - row: "Row 3"
   common: "Polka Dot Begonia"
   latin: "Begonia maculata"
-  notes: "Silver-spotted angel-wing leaves, red undersides. After the flowers: new leaves coming in bronze, and the red underside of a big leaf (Dec 2026)."
-  photos: [/img/living-wall/plant2.jpg, /img/living-wall/polka-dot-begonia-flower.jpg, /img/living-wall/polka-dot-begonia-new-leaf.jpg, /img/living-wall/polka-dot-begonia-underside.jpg]
+  notes: "Silver-spotted angel-wing leaves, red undersides."
+  photos: [/img/living-wall/plant2.jpg, /img/living-wall/polka-dot-begonia-new-leaf.jpg, /img/living-wall/polka-dot-begonia-underside.jpg, /img/living-wall/polka-dot-begonia-buds.jpg, /img/living-wall/polka-dot-begonia-flower-july.jpg, /img/living-wall/polka-dot-begonia-flower.jpg, /img/living-wall/polka-dot-begonia-sunburned.jpg, /img/living-wall/polka-dot-begonia-rot.jpg]
+  captions: ["", "New leaves come in bronze", "Red underside", "Flower buds, July 5, 2026", "In flower, July 23, 2026", "August 16, 2026", "Sunburned red, April 2025", "The leaf rot, May 2026"]
   drawing: /img/living-wall/drawings/polka-dot-begonia.jpg
+  growing: |
+    I got this as one leaf from a friend and currently have 4 or 5 plants' worth of it. It is a nice, happy plant and has grown a lot, but it seems to have some kind of pathogen living within it. My best guess is that it's a fungus or a virus. We tried 16S sequencing to see if we could find something, but couldn't figure out what was going on.
+
+    Basically, what happens is that under almost all conditions, especially if the leaves are wet at all, the connection point between the petiole and the lamina starts rotting, and then the leaf abscises. This seems to be less of a problem with brighter light. I've upgraded this one from around 250 FC to more like 600 FC, but it's still an issue.
+
+    Weirdly, the plants keep putting out new leaves even though all their old leaves abscise, maybe 1 month after full expansion. The one time I've gotten this to flower was under that scenario: I think that plant only had like 2 leaves that hadn't abscised, but it still flowered.
+
+    I also had some plants of this in pots that got sunburned from some east-facing sun. They looked pretty for a while and eventually ended up looking very ugly, but I really like the bright red look.
+
+    I think I've gotten the leaf rot to affect it less, and I have some water props that seem fairly clean to me, so I might be able to give this back to the friend who gave it to me. He lost his to some kind of pathogen attack too, and he thinks it was probably fungus.
 
 - row: "Row 3"
   common: "Polka Dot Plant"
   latin: "Hypoestes phyllostachya"
   notes: "Pink-freckled small leaves."
   photos: [/img/living-wall/plant13.jpg, /img/living-wall/polka-dot-plant-flower.jpg]
+  captions: ["", "In flower"]
   drawing: /img/living-wall/drawings/polka-dot-plant.jpg
+  growing: |
+    This got really etiolated when it had bad lighting, and I had a hard time keeping it short and squat. I ended up with a very weird situation where the plant was maybe 80 cm tall but looked like it was 40 cm, because the main stem didn't have room for 80 cm and circled around like a bendy straw, doing a vertical loop-de-loop.
+
+    Since I've been trimming it more aggressively and getting it more light, it's definitely been happier. It's putting out a lot more little trichomes on the new leaves, and making a lot more pink and a lot less green. I have gotten it to flower by aggressively trimming it, and the floral stalks appear to be taller and less leafy. I'm still trying to understand exactly how to shift it between its vegetative and flowering modes, but now it flowers fairly consistently.
 
 - row: "Row 3"
   common: "Neon Pothos"
@@ -96,16 +135,14 @@
   common: "Syngonium"
   latin: "Syngonium podophyllum 'Neon Robusta'"
   tags: ["ID to confirm"]
-  notes: "A whole cluster of them. Second photo: a pink leaf, Dec 2026. Probably 'Neon Robusta', going by the solid pink leaves that fade to green."
+  notes: "A whole cluster of them. Probably 'Neon Robusta', going by the solid pink leaves that fade to green."
   photos: [/img/living-wall/plant8.jpg, /img/living-wall/syngonium-pink.jpg]
+  captions: ["", "A pink leaf, Dec 2026"]
   drawing: /img/living-wall/drawings/syngonium.jpg
+  growing: |
+    I've had this for about 16 months; I got it from a friend. In higher light they produce much pinker leaves, and in lower light they're much greener. You can see some of the variation in leaf color here.
 
-- row: "Row 3"
-  common: "Umbrella plant"
-  latin: "Schefflera sp."
-  notes: "Yet another umbrella."
-  photos: [/img/living-wall/umbrella-tree.jpg]
-  drawing: /img/living-wall/drawings/umbrella-bushy.jpg
+    I've been trying to get this to grow in climbing form with moss poles kept constantly wet by a capillary system. My initial moss poles didn't stay wet long enough, so I wrapped those with a lot more sphagnum and added the capillary system to keep them constantly damp. I think it's starting to do something. I have one of these on top of the living wall.
 
 - row: "Row 3"
   common: "Heartleaf Philodendron"
@@ -113,14 +150,18 @@
   notes: "Small, heart-shaped leaves."
   photos: [/img/living-wall/heartleaf-philodendron.jpg]
   drawing: /img/living-wall/drawings/heartleaf-philodendron.jpg
+  growing: |
+    New leaves look pretty healthy, and they're starting to grow a decent amount. The leaves are a little bit bigger and a more interesting color, with kind of a red undertone. One of the heartleaf philodendrons inside the living wall has finally transitioned into climbing mode, and I think it's looking very nice.
 
 - row: "Row 3"
   common: "Tradescantia 'Nanouk'"
   latin: "Tradescantia cerinthoides 'Nanouk'"
   tags: ["ID to confirm"]
   notes: "Pink, cream and green striped leaves. Probably 'Nanouk', with better photos to come."
-  photos: [/img/living-wall/plant24.jpg, /img/living-wall/plant23.jpg]
+  photos: [/img/living-wall/plant24.jpg]
   drawing: /img/living-wall/drawings/tradescantia-nanouk.jpg
+  growing: |
+    I got this as a very tiny plant, and it largely didn't grow. It was kind of in the shade, and a decent amount of it died. Since it got more light, it's been growing some, and I really hope it will eventually recover.
 
 - row: "Row 3"
   common: "Tradescantia zebrina"
@@ -128,6 +169,10 @@
   notes: "The regular silver-striped wandering dude, here in flower (Dec 2026)."
   photos: [/img/living-wall/tradescantia-zebrina-flower.jpg]
   drawing: /img/living-wall/drawings/wandering-dude.jpg
+  growing: |
+    I have a bunch of these and prop them regularly. They do really well in water props, and I've also done some direct soil props. I do find it challenging to keep the bottom of the plant looking nice; I think if it gets dry, you lose leaves from the bottom.
+
+    They kind of run all over the wall, and I periodically do big trims of them. Occasionally I get flowers, which is great. Their colors are much brighter and the striping is much more obvious when they're getting strong light, but they survive well even in quite dim light.
 
 - row: "Row 3"
   common: "Baby Rubber Plant"
@@ -135,60 +180,89 @@
   notes: "Thick, glossy, spoon-shaped leaves."
   photos: [/img/living-wall/plant12.jpg]
   drawing: /img/living-wall/drawings/baby-rubber-plant.jpg
+  growing: |
+    It seemed to be struggling and was losing a lot of leaves when I first got it. I think it just was not getting enough light: something like 50 FC of natural daylight, because it was a ways away from a window. When I got it up to more like 250 FC with the first grow light, it stopped losing leaves. Now it gets around 800 FC most of the time, and that's when it's actually been able to start growing decently well.
+
+    I've made a couple of props of it. They do well in water, but I've mostly struggled to get them growing in soil.
 
 - row: "Row 3"
   common: "Blue star fern"
   qualifier: "(large bluish leaves)"
   latin: "Phlebodium aureum"
   tags: ["ID to confirm"]
-  notes: "Blue-green fronds, prefers soil not drying to lower than 2/10. Fronds getting larger with age, I've seen them 60+ cm in length in outdoor living walls, but my largest are more like 15 cm."
+  notes: "Blue-green fronds. I also sometimes call it the rabbit's foot fern. I'm not sure which it is, but it does have a rabbit's-foot-like rhizome on the bottom."
   photos: [/img/living-wall/plant10.jpg]
   drawing: /img/living-wall/drawings/blue-star-fern.jpg
+  growing: |
+    This was very sad, with small leaves, when it was in low light, probably somewhere around 50 FC. Since I added more light, I've been getting much larger leaves; my longest at this point, stem and leaf together, are probably 50 to 60 cm. I have also succeeded at propagating it.
+
+    I try to keep the soil constantly damp, no lower than a 2 out of 10 on my moisture meter, but I don't think it really needs it too badly.
 
 - row: "Row 5"
   common: "Purple Shamrock"
   latin: "Oxalis triangularis"
   notes: "Deep purple, three triangular leaflets."
   photos: [/img/living-wall/plant20.jpg, /img/living-wall/purple-shamrock-flower.jpg]
+  captions: ["", "In flower"]
   drawing: /img/living-wall/drawings/purple-shamrock.jpg
+  growing: |
+    This died early on in the living wall. It was actually in a different pocket then, a top-level one, and it disappeared. After I added the grow lights, 8 months later or something, it ended up reappearing, and it has since become very vigorous. It's basically constantly blooming. I think it's really happy getting 800 FC.
 
 - row: "Row 5"
   common: "Tradescantia oyster"
   latin: "Tradescantia spathacea 'Sitara'"
   tags: ["ID to confirm"]
   notes: "Moses-in-the-cradle — the longer, blade-like Tradescantia. This has been with the wall since the beginning. Faced with very low light for the first ~8 months, it declined rapidly, leaving some space in its pot for other plants. Since getting grow lights, it's started growing well, and I'm now even starting to propagate it back into the pot. In the remaining space, I've planted a small-leaved variety that I'm pretty confident is Tradescantia 'Nanouk'. The striped form is probably 'Sitara', also sold as 'Tricolor'."
-  photos: [/img/living-wall/oyster-plant.jpg]
+  photos: [/img/living-wall/oyster-plant.jpg, /img/living-wall/plant23.jpg]
   drawing: /img/living-wall/drawings/oyster-plant.jpg
+  growing: |
+    This got really stretched out and weak before I had grow lights. Since then, it's been doing a really good job of putting out compact and very colorful growth. I let it get pretty dry, and I think it likes it; it seems drought tolerant.
+
+    I am in the weird situation where there's like 10 inches of blank, thin, spindly growth before it gets to the light, just because of where the canopy is in the wall. Maybe one day I'll address that, trim things back and get it more compact, or maybe I won't. Maybe this is an upside of it being in a living wall rather than a standalone pot.
 
 - row: "Row 6"
   common: "Stara"
   latin: "Monstera deliciosa"
   tags: ["ID to confirm"]
-  notes: "The only remaininst monstera from my original batch of 3, which survived many months of almost zero light (<40 FC at daily peak) and conistent dessication due to the soil pocket being too small for it. Earned her name through a Claude transcription error, and it's stuck. I've bought several products just for her, including Cal-mag foliar spray magnesium, Kelpak kelp biostimulant, two mini-water-pockets of sphagnum moss for aerial roots to increase water supply, and most recently added a new soil pocket to do the same. After 9 months of slow decline and no new leaves, she's finally recovering and starting to grow vigorously. Second photo: a big mature leaf, Dec 2026."
+  notes: "The only remaining monstera from my original batch of 3, which survived many months of almost zero light (<40 FC at daily peak) and consistent desiccation due to the soil pocket being too small for it. Earned her name through a Claude transcription error, and it's stuck. I've bought several products just for her, including Cal-mag foliar spray magnesium, Kelpak kelp biostimulant, two mini-water-pockets of sphagnum moss for aerial roots to increase water supply, and most recently added a new soil pocket to do the same. After 9 months of slow decline and no new leaves, she's finally recovering and starting to grow vigorously."
   photos: [/img/living-wall/plant19.jpg, /img/living-wall/stara-monstera-mature-leaf.jpg]
+  captions: ["", "A big mature leaf, Dec 2026"]
   drawing: /img/living-wall/drawings/stara-monstera.jpg
+  growing: |
+    Recently, I've trimmed down to only 2 or 3 plants per pot, which will hopefully get us more mature leaves. I've also had kind of constant thrips issues, but I think I'm finally moving past them, more or less. I'm also starting to support the stems with some structural supports, at least for the 2 on top of the living wall, and I think that is starting to give me some more mature leaves.
 
 - row: "Row 6"
   common: "Boston fern"
   latin: "Nephrolepis obliterata"
   tags: ["ID to confirm"]
-  notes: "Not 100% sure on the ID, fronds remain much shorter than this species sometimes does. Photos from Dec 2026: the main plant, one spreading through the wall, and a propagated one in its own pot."
+  notes: "Not 100% sure on the ID; fronds remain much shorter than this species sometimes does."
   photos: [/img/living-wall/boston-fern.jpg, /img/living-wall/boston-fern-spreading.jpg, /img/living-wall/boston-fern-propagation.jpg]
+  captions: ["The main plant, Dec 2026", "Spreading through the wall", "A propagated one in its own pot"]
   drawing: /img/living-wall/drawings/boston-fern.jpg
+  growing: |
+    I'm more aggressive about keeping the soil damp for this one than for the blue star fern: I try to stay at 2 to 3 out of 10 or above. I've also successfully propagated it. It makes these long, thread-like structures (stolons) that make a new fern when they find a new area to grow in. That's how I successfully propped a couple into new soil boxes.
+
+    I also just put some sphagnum moss around in the wall and sprayed it to keep it wet, and that seems to be getting it to root there and build new leaves, which is very exciting.
 
 - row: "Row 6"
   common: "Bird's Nest Fern"
   latin: "Asplenium nidus"
-  notes: "Glossy, ripple-edged fronds in a rosette. First photo is from early 2025, right when I built the living wall; second is Dec 2026."
+  notes: "Glossy, ripple-edged fronds in a rosette."
   photos: [/img/living-wall/birds-nest-fern-early.jpg, /img/living-wall/birds-nest-fern.jpg]
+  captions: ["Early 2025, right when I built the living wall", "December 2026"]
   drawing: /img/living-wall/drawings/birds-nest-fern.jpg
+  growing: |
+    It has looked beautiful from the beginning and has not grown that fast. It seemed happy in low light, and it seems happy in high light too. I'm now trying to use it as kind of the shade background behind the Ficus Audrey.
 
 - row: "Row 6"
   common: "Selaginella"
   latin: "Selaginella sp."
-  notes: "Low, mossy, fern-ally ground cover. A new addition June 2026, I've always wanted to grow this early-diverged plant and am excited to try doing so. Placed in a hand-sewn add-on fabric pot in the shade of a vigorously-growing Ficus Audrey. Second photo: a bright lime green one in my Neon moss cube, Dec 2026."
-  photos: [/img/living-wall/plant16.jpg, /img/living-wall/cube-neon-front-1.jpg]
+  notes: "Low, mossy, fern-ally ground cover. Added June 2026; I've always wanted to grow this early-diverged plant and am excited to try doing so. Placed in a hand-sewn add-on fabric pot in the shade of a vigorously-growing Ficus Audrey."
+  photos: [/img/living-wall/plant16.jpg, /img/living-wall/cube-neon-front-1.jpg, /img/living-wall/cube-broken-tree-top.jpg]
+  captions: ["In the wall", "Prop in the Neon moss cube", "Prop in the Broken Tree cube, on the left"]
   drawing: /img/living-wall/drawings/selaginella.jpg
+  growing: |
+    A relatively new addition, and I am still learning to prop it. I think I have pulled off a few successful props, including the ones in my moss cubes. I keep this one constantly wet using a wicking system from a hidden water bottle inside the plant wall.
 
 - row: "Row 6"
   common: "Chinese Evergreen"
@@ -198,17 +272,31 @@
   notes: "New addition, Dec 2026. Green leaves heavily splashed and veined with hot pink, tucked just under the top board. Looks like one of the red Aglaonema hybrids such as 'Red Valentine' rather than a Dieffenbachia."
   photos: [/img/living-wall/aglaonema.jpg]
   drawing: /img/living-wall/drawings/red-aglaonema.jpg
+  growing: |
+    I think this one and my ZZ plant both really want to be upright, vertical plants, which is unfortunate in a living wall, where you kind of want things tilted out to the side.
 
 - row: "Unrecorded"
   common: "ZZ Plant"
   latin: "Zamioculcas zamiifolia"
-  notes: "One group of propagated plants, with at least one member in the wall (first photo) and the rest in a pot outside it (second photo)."
+  notes: "One group of propagated plants, with one in the wall and the rest in a pot outside it."
   photos: [/img/living-wall/zz-plant-wall.jpg, /img/living-wall/zz-plant.jpg]
+  captions: ["In the wall", "In its pot"]
   drawing: /img/living-wall/drawings/zz-plant.jpg
+  growing: |
+    I've mostly had this outside the living wall and just recently transplanted one bulb into it. It did nothing for forever. It was in pretty low light, maybe 100-ish FC, so I tried to keep it relatively dry between waterings to keep it from root rotting. Over the course of my last two houses it's gotten more and less light in waves, and I get some new leaves periodically when I give it more.
+
+    The one in the living wall is getting close to 1,000 FC, and I think it is liking that, though it's also maybe bleaching a little bit. I'm hoping it will really settle in there and start pumping out a bunch of new leaves. It's unclear how much this wants to be grown with its leaves out to the side instead of vertically. I think this one and my Chinese evergreen both really want to be upright, vertical plants, which is unfortunate in a living wall, where you kind of want things tilted out to the side.
 
 - row: "Unrecorded"
   common: "Ficus Audrey"
   latin: "Ficus benghalensis 'Audrey'"
-  notes: "The big one reaching out of the left side of the wall. Second photo: its aerial root growing down inside the wall."
+  notes: "The big one reaching out of the left side of the wall."
   photos: [/img/living-wall/ficus-audrey.jpg, /img/living-wall/ficus-audrey-aerial-root.jpg]
+  captions: ["", "Aerial root growing down inside the wall"]
   drawing: /img/living-wall/drawings/ficus-audrey.jpg
+  growing: |
+    I have quite a few Ficus Audreys, all cloned from one about 2 m tall that I inherited from some friends. The one in the living wall is my fastest-growing and happiest. I'm really stoked about some of the aerial roots that are developing at the bottom of it. You can see one kind of wrapping over some pothos.
+
+    It seems happiest and shapes best if I pinch off the apical meristems after about 3 leaves, to get lots of branching. It would be a lot bigger except that I've repeatedly cut off propagules to try to get light to the plants underneath it.
+
+    It's now quite tall, probably close to 1 m. That's good, because it means the top sections are sitting outside the living wall, shading only the wood at the top, the side of the wall, or the bottom of the Monstera pots above it. Hopefully I can start letting it grow a little thicker and get more total leaf mass.

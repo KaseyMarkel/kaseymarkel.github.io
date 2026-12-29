@@ -1,5 +1,5 @@
 ---
-title: "House Plants"
+title: "Houseplants"
 slug: "living-wall"
 socialShare: false
 ---
@@ -42,11 +42,13 @@ socialShare: false
 </style>
 {{< /rawhtml >}}
 
-House plants I grow, with an emphasis on my 1-square-meter mixed media living wall.
+Houseplants I grow, with an emphasis on my 1-square-meter mixed media living wall.
 
 {{< plant-section id="living-wall" title="Living Wall" >}}
 
 This is a 1 square meter living wall I designed and built. It's a fairly complex mixed media project, requiring a waterproof frame that contains many places for plants to live.
+
+I had the idea in February 2025 and mostly built out the structure by May, then got my first grow light in August and the others in October. It's been roughly complete since then, though I've made various changes to what's growing where and exactly what's on top, including the top buckets.
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
@@ -118,6 +120,8 @@ Here's the wall as of December 2026. The grow light now runs about 12 hours a da
 
 This is a small desktop wall with water constantly running down it: an aquarium pump sits in a reservoir at the bottom and pushes water up behind the plants. It has been a pretty hard project, and it has not worked reliably.
 
+I'm building off SerpaDesign's [Mini Self-Watering Moss Wall](https://www.youtube.com/watch?v=Bv7yPldAxpQ). I ended up building mine fairly differently, because I wanted it to look better, to use some professionals, and to work with materials that were still available.
+
 **The build.** I drew up the design and had the box fabricated at TAP Plastics in May 2026. It is a watertight box of ⅛" clear cast acrylic, 6" wide, 10" high and 3" deep, open at the front except for a 3" lip across the bottom that makes the reservoir. A hole in the back lets the pump's power cable through. I learned some things with this version, like not to accidentally use white silicone instead of clear. I also designed a big one, 10" × 36", to build if this one grew well.
 
 **First planting: wild moss.** I initially seeded it with natural mosses, gathered in a sustainability-conscious fashion out in national forest land. Most of those did not do well, and I completely abandoned the project for a while after one of my rats, Click, ripped the plants apart.
@@ -141,6 +145,8 @@ This is a small desktop wall with water constantly running down it: an aquarium 
   <figure><img loading="lazy" src="/img/living-wall/drip-wall-december.jpg" alt="December 29, 2026"><figcaption>December 29, 2026</figcaption></figure>
 </div>
 {{< /rawhtml >}}
+
+**Light.** My grow light is on a 12-hour timer. The top of the drip wall gets about 1,000 FC, and the bottom gets about 350 FC.
 
 **Water.** I found all of the original mosses in moving water, so I started with water from the same streams. When that ran out I switched to various bottled and distilled waters. I do slightly wonder whether the wrong water is killing things, but the plants seem mostly fine with it. I recently started dissolving a little fertilizer in the water, keeping it pretty light for now.
 
@@ -217,7 +223,7 @@ Here are the first four of mine, in December 2026.
 
 {{< /plant-section >}}
 
-The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of each one. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+The tables below cover the plants in the living wall now, my houseplants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, a pencil-style botanical sketch of each one, and my notes on growing it. FC is foot-candles of light, and moisture numbers are out of 10 on my soil moisture meter. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
 
 To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
 

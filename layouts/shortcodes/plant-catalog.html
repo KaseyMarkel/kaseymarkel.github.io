@@ -1,7 +1,7 @@
 {{- /* Plant catalog. Reads data/living_wall.yaml, house_plants.yaml and
        past_plants.yaml and renders each as a click-to-expand list of plant cards, sorted alphabetically by common name. Each card supports
-       a long note, any number of photos and an optional pencil-style drawing
-       (drawn by Claude). Click a photo or drawing for an in-page lightbox
+       a photo grid with the pencil-style drawing (by Claude) always at bottom right,
+       a description and a column of growing notes. Click a photo or drawing for an in-page lightbox
        (no new tab). */ -}}
 <style>
 .lw-catalog { border:1px solid #c9d3c2; border-radius:12px; margin:34px 0; background:#f7f9f4; overflow:hidden; }
@@ -19,23 +19,31 @@
 .lw-body { padding:4px 22px 24px; border-top:1px solid #e4ebde; }
 
 
-.lw-card { display:flex; gap:24px; padding:20px 0 32px; border-bottom:1px solid #e4ebde; align-items:flex-start; }
+/* the tables are wider than the text column so photos, plant and notes sit side by side */
+.lw-catalog { width:min(1240px,calc(100vw - 40px)); margin-left:50%; transform:translateX(-50%); }
+.lw-card, .lw-head { display:grid; grid-template-columns:466px minmax(0,4fr) minmax(0,7fr); gap:28px; }
+.lw-head { padding:14px 0 10px; border-bottom:1px solid #c9d3c2; font-family:"Helvetica Neue",system-ui,sans-serif;
+  font-size:11px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:#5a7a52; }
+.lw-card { padding:22px 0 28px; border-bottom:1px solid #e4ebde; align-items:start; }
 .lw-card:last-child { border-bottom:none; }
 
-.lw-photos { flex:0 0 auto; display:flex; flex-direction:column; gap:8px; }
+/* photo grid: the sketch is always the bottom-right cell */
+.lw-media { display:grid; gap:12px 8px; grid-template-columns:repeat(var(--c),var(--w)); --w:200px; align-items:start; }
+.lw-media.c3 { --w:150px; }
+.lw-media figure { margin:0; }
 .lw-shot { display:block; line-height:0; cursor:zoom-in; }
-.lw-photos img { height:210px; width:auto; border-radius:6px; border:1px solid #c9d3c2; display:block; }
-.lw-ph { width:160px; height:210px; border-radius:6px; border:1px solid #c9d3c2;
-  background:linear-gradient(150deg,#dfe8d8,#cdddc4);
-  display:flex; align-items:center; justify-content:center; color:#5a7a52; }
+.lw-media img, .lw-ph { width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; border-radius:6px; border:1px solid #c9d3c2; display:block; }
+.lw-media .lw-drawing { grid-column-end:-1; }
+.lw-drawing img { border-color:#e4ebde; background:#f8f5ec; }
+.lw-media figcaption { font-family:"Helvetica Neue",system-ui,sans-serif; font-size:12px; line-height:1.35; color:#5f7258; margin-top:5px; }
+.lw-ph { background:linear-gradient(150deg,#dfe8d8,#cdddc4); display:flex; align-items:center; justify-content:center; color:#5a7a52; }
 .lw-ph svg { width:54px; height:54px; opacity:.55; }
 
-.lw-drawing { flex:0 0 auto; margin:0; }
-.lw-drawing img { height:210px; width:auto; border-radius:6px; border:1px solid #e4ebde; display:block; background:#f8f5ec; }
-.lw-drawing figcaption { font-family:"Helvetica Neue",system-ui,sans-serif; font-size:10px; letter-spacing:0.12em;
-  text-transform:uppercase; color:#8a9a82; margin-top:5px; text-align:center; }
-
-.lw-text { flex:1; min-width:0; }
+.lw-text, .lw-grow { min-width:0; }
+.lw-grow { font-size:16px; line-height:1.6; color:#3a5042; }
+.lw-grow p { margin:0 0 12px; font-size:inherit; line-height:inherit; }
+.lw-grow > :last-child { margin-bottom:0; }
+.lw-grow h5 { display:none; }
 .lw-common { font-family:'Lora',serif; font-size:21px; line-height:1.2; color:#1f3b2c; }
 .lw-qual { font-size:14px; color:#54684c; }
 .lw-latin { font-family:'Lora',serif; font-style:italic; color:#5a7a52; font-size:15px; margin-top:2px; }
@@ -43,7 +51,7 @@
   letter-spacing:0.12em; text-transform:uppercase; color:#5a7a52; border:1px solid #c9d3c2;
   border-radius:999px; padding:2px 9px; margin:8px 6px 0 0; white-space:nowrap; }
 .lw-note { font-size:16px; line-height:1.6; color:#3a5042; margin-top:10px; max-width:62ch; }
-.lw-death { font-family:'Lora',serif; font-size:15px; line-height:1.6; color:#33473a; margin-top:12px;
+.lw-death { font-family:'Lora',serif; font-size:15px; line-height:1.6; color:#33473a; margin:0 0 14px;
   padding-left:12px; border-left:3px solid #b9a58c; }
 .lw-death b { display:block; font-family:"Helvetica Neue",system-ui,sans-serif; font-size:11px; font-weight:600;
   letter-spacing:0.12em; text-transform:uppercase; color:#8a7355; margin-bottom:3px; }
@@ -64,13 +72,19 @@
 .lw-lightbox::after { content:"\2715"; position:fixed; top:16px; right:22px; color:#fff; font-size:26px;
   opacity:.75; pointer-events:none; }
 
-@media (max-width:600px) {
-  .lw-card { flex-direction:column; gap:14px; }
-  .lw-photos { width:100%; }
-  .lw-photos img { height:auto; width:100%; }
-  .lw-ph { width:100%; height:240px; }
-  .lw-drawing { align-self:center; }
-  .lw-drawing img { height:auto; width:100%; max-width:300px; }
+@media (max-width:1080px) {
+  .lw-head { display:none; }
+  .lw-card { grid-template-columns:auto minmax(0,1fr); gap:20px 24px; }
+  .lw-media { --w:150px; }
+  .lw-media.c3 { --w:120px; }
+  .lw-grow { grid-column:1 / -1; }
+  .lw-grow h5 { display:block; margin:0 0 6px; font-family:"Helvetica Neue",system-ui,sans-serif; font-size:11px; font-weight:600;
+    letter-spacing:0.12em; text-transform:uppercase; color:#5a7a52; }
+}
+@media (max-width:640px) {
+  .lw-card { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .lw-media, .lw-media.c3 { grid-template-columns:repeat(var(--c),minmax(0,1fr)); }
+  .lw-body { padding-left:14px; padding-right:14px; }
 }
 @media (prefers-reduced-motion:reduce) {
   .lw-card.firefly .lw-ph svg { animation:none; }
@@ -79,7 +93,7 @@
 
 {{- $tables := slice
   (dict "id" "wall-plants" "title" "In the living wall now" "plants" .Site.Data.living_wall)
-  (dict "id" "house-plants" "title" "House plants outside the wall" "plants" .Site.Data.house_plants)
+  (dict "id" "house-plants" "title" "Houseplants outside the wall" "plants" .Site.Data.house_plants)
   (dict "id" "past-plants" "title" "Past plants" "plants" .Site.Data.past_plants)
 -}}
 {{- range $tables }}
@@ -88,6 +102,7 @@
 <details class="lw-catalog" id="{{ .id }}">
   <summary><span>{{ .title }}</span><span class="lw-count">{{ $n }} plant species</span></summary>
   <div class="lw-body">
+    <div class="lw-head"><span>Photos</span><span>Plant</span><span>{{ if eq .id "past-plants" }}What happened{{ else }}Growing notes{{ end }}</span></div>
     {{- /* Sort key ignores case and punctuation, so "Oval Fern" files under O. */ -}}
     {{- $items := slice -}}
     {{- range .plants -}}
@@ -97,25 +112,33 @@
     {{- range sort $items "key" -}}
       {{- $p := .plant }}
       <div class="lw-card{{ if $p.firefly }} firefly{{ end }}">
-        <div class="lw-photos">
+        {{- $n := add (len ($p.photos | default (slice 1))) (cond (isset $p "drawing") 1 0) -}}
+        {{- $c := cond (or (eq $n 3) (gt $n 4)) 3 (cond (gt $n 1) 2 1) }}
+        <div class="lw-media c{{ $c }}" style="--c:{{ $c }}">
           {{- with $p.photos }}
-            {{- range . }}
-            <a class="lw-shot" href="{{ . }}"><img src="{{ . }}" alt="{{ $p.common }}" loading="lazy"></a>
+            {{- range $i, $src := . }}
+            {{- $cap := "" }}{{ with $p.captions }}{{ $cap = index . $i }}{{ end }}
+            <figure><a class="lw-shot" href="{{ $src }}"><img src="{{ $src }}" alt="{{ $p.common }}{{ with $cap }}: {{ . }}{{ end }}" loading="lazy"></a>{{ with $cap }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
             {{- end }}
           {{- else }}
             <div class="lw-ph"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7 6 4 9 4 14a8 8 0 0016 0c0-5-3-8-8-12z"/></svg></div>
           {{- end }}
+          {{- with $p.drawing }}
+          <figure class="lw-drawing"><a class="lw-shot" href="{{ . }}"><img src="{{ . }}" alt="Pencil sketch of {{ $p.common }}" loading="lazy"></a><figcaption>Sketch by Claude</figcaption></figure>
+          {{- end }}
         </div>
-        {{- with $p.drawing }}
-        <figure class="lw-drawing"><a class="lw-shot" href="{{ . }}"><img src="{{ . }}" alt="Pencil sketch of {{ $p.common }}" loading="lazy"></a><figcaption>Sketch by Claude</figcaption></figure>
-        {{- end }}
         <div class="lw-text">
           <div class="lw-common">{{ $p.common }}{{ with $p.qualifier }} <span class="lw-qual">{{ . }}</span>{{ end }}</div>
           {{- with $p.latin }}<div class="lw-latin">{{ . }}</div>{{ end }}
           {{- range $p.tags }}<span class="lw-tag">{{ . }}</span>{{ end }}
           {{- with $p.notes }}<div class="lw-note">{{ . }}</div>{{ end }}
-          {{- with $p.death }}<div class="lw-death"><b>{{ $p.death_label | default "Cause of death" }}</b>{{ . }}</div>{{ end }}
         </div>
+        {{- if or $p.growing $p.death }}
+        <div class="lw-grow">
+          {{- with $p.death }}<div class="lw-death"><b>{{ $p.death_label | default "Cause of death" }}</b>{{ . }}</div>{{ end }}
+          {{- with $p.growing }}<h5>Growing notes</h5>{{ range split (strings.TrimSpace .) "\n\n" }}<p>{{ . }}</p>{{ end }}{{ end }}
+        </div>
+        {{- end }}
       </div>
     {{- end }}
   </div>

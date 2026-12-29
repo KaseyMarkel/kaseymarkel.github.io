@@ -252,7 +252,7 @@ def prayer():
     s.shape(leafpts(512,215,80,60),7,ov(.5,.7),green('a5bd7a','d0dfa5',3));s.shape(leafpts(518,170,100,52),6,ov(.5,.7),green('b5c98c','d0dfa5',3))
     for a in(20,75,150,215,300): s.shape(leafpts(548,180,a,34),11,ov(.7,.45),lambda u,v,x:mix(np.broadcast_to(C('efeaf2'),u.shape+(3,)),C('a78cc4'),line(mid(v,x),1.5)*.6*(u<.6)),hl=.2)
     for i in range(8): s.stem([(450,1052),(410+i*12,1070),(388+i*18,1086)],1.6,'a08a66',taper=.3)
-    s.save(OUT+'prayer-plant.jpg','Maranta leuconeura','Prayer Plant')
+    s.save(OUT+'prayer-plant.jpg',"Maranta leuconeura 'Lemon Lime'",'Prayer Plant')
 def sundew():
     s=Sk(16);st=lambda u:np.where(u<.45,.42+.1*u,np.clip(.46+(u-.45)*3.2,0,1))*np.sqrt(np.clip(1-np.clip((u-.88)/.12,0,1)**2,0,1))
     lf=lambda u,v,x:mix(mix(np.broadcast_to(C('8fb04a'),u.shape+(3,)),C('c07a48'),np.clip((u-.5)*1.4,0,1)*.45),C('b9cf78'),line(mid(v,x),1.5)*.7)

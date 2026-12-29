@@ -6,10 +6,13 @@
   latin: "Petunia 'Firefly' · Light Bio"
   tags: ["Bioluminescent"]
   firefly: true
-  notes: "The glowing centerpiece of the top row. Second photo: glowing in the dark."
+  notes: "The glowing centerpiece of the top row."
   death: "I think it was growing great but just eventually senesced; it's an annual. I tried propagating it but couldn't succeed."
   photos: [/img/living-wall/plant25.jpg, /img/living-wall/firefly-petunia-glowing.jpg]
+  captions: ["", "Glowing in the dark"]
   drawing: /img/living-wall/drawings/firefly-petunia.jpg
+  growing: |
+    I had a couple of these outdoors, since they say they must be outdoors and getting several hours of direct sun, but those did not do very well. I think they got eaten by squirrels. The one that I successfully grew inside was getting about 1,000 FC, maybe even up towards 1,800. I was bending all the lights towards it to try to give it "direct sun", which should be about 10,000 FC. It just grew beautifully until it senesced.
 
 - common: "Kalanchoe"
   latin: "Kalanchoe blossfeldiana"
@@ -27,18 +30,19 @@
   drawing: /img/living-wall/drawings/purple-passion.jpg
 
 - common: "Prayer Plant"
-  latin: "Maranta leuconeura"
-  tags: ["ID to confirm"]
-  notes: "Second photo: in flower at its new home, April 2026."
+  latin: "Maranta leuconeura 'Lemon Lime'"
+  notes: "'Lemon Lime', with bright green veins."
   death_label: "What happened"
   death: "They were doing well for a while, and I'm not sure why they started doing badly. I pruned them a bunch and ended up giving them away to an area that had much more sun. They did really well and started flowering over there."
   photos: [/img/living-wall/prayer-plant.jpg, /img/living-wall/prayer-plant-flower.jpg]
+  captions: ["", "In flower at its new home, April 2026"]
   drawing: /img/living-wall/drawings/prayer-plant.jpg
 
 - common: "Sundew"
   latin: "Drosera capensis"
   tags: ["ID to confirm"]
-  notes: "A carnivorous plant with sticky leaves. Photos from August 2026: my rat Click taking an interest, and in flower a few days later."
+  notes: "A carnivorous plant with sticky leaves."
   death: "I'm not sure. It took some damage from Click, but I also think it had some fungus growing in the roots. I tried to keep it consistently damp, but maybe should have changed out the water more often. Eventually it looked like it had a kind of root rot. It did flower shortly before it died, which I thought might be a stress flower."
   photos: [/img/living-wall/drosera-rat.jpg, /img/living-wall/drosera-flower.jpg]
+  captions: ["My rat Click taking an interest, August 2026", "In flower a few days later"]
   drawing: /img/living-wall/drawings/sundew.jpg
