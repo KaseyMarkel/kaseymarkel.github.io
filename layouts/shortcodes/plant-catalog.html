@@ -83,8 +83,10 @@
   (dict "id" "past-plants" "title" "Past plants" "plants" .Site.Data.past_plants)
 -}}
 {{- range $tables }}
+{{- $sp := slice }}{{ range .plants }}{{ $sp = $sp | append (delimit (first 2 (split .latin " ")) " ") }}{{ end }}
+{{- $n := len (uniq $sp) }}{{/* cultivars of one species count once */}}
 <details class="lw-catalog" id="{{ .id }}">
-  <summary><span>{{ .title }}</span><span class="lw-count">{{ len .plants }} plant{{ if ne (len .plants) 1 }}s{{ end }}</span></summary>
+  <summary><span>{{ .title }}</span><span class="lw-count">{{ $n }} plant species</span></summary>
   <div class="lw-body">
     {{- /* Sort key ignores case and punctuation, so "Oval Fern" files under O. */ -}}
     {{- $items := slice -}}

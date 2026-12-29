@@ -94,8 +94,9 @@
 
 - row: "Row 3"
   common: "Syngonium"
-  latin: "Syngonium podophyllum"
-  notes: "A whole cluster of them. Second photo: a pink leaf, Dec 2026."
+  latin: "Syngonium podophyllum 'Neon Robusta'"
+  tags: ["ID to confirm"]
+  notes: "A whole cluster of them. Second photo: a pink leaf, Dec 2026. Probably 'Neon Robusta', going by the solid pink leaves that fade to green."
   photos: [/img/living-wall/plant8.jpg, /img/living-wall/syngonium-pink.jpg]
   drawing: /img/living-wall/drawings/syngonium.jpg
 
@@ -115,7 +116,7 @@
 
 - row: "Row 3"
   common: "Tradescantia 'Nanouk'"
-  latin: "Tradescantia fluminensis 'Nanouk'"
+  latin: "Tradescantia cerinthoides 'Nanouk'"
   tags: ["ID to confirm"]
   notes: "Pink, cream and green striped leaves. Listed as wandering dude until Dec 2026; probably 'Nanouk', with better photos to come."
   photos: [/img/living-wall/plant24.jpg, /img/living-wall/plant23.jpg]
@@ -130,7 +131,7 @@
 
 - row: "Row 3"
   common: "Baby Rubber Plant"
-  latin: "Peperomia obtusifolia"
+  latin: "Peperomia obtusifolia 'Variegata'"
   notes: "Thick, glossy, spoon-shaped leaves."
   photos: [/img/living-wall/plant12.jpg]
   drawing: /img/living-wall/drawings/baby-rubber-plant.jpg
@@ -153,8 +154,9 @@
 
 - row: "Row 5"
   common: "Tradescantia oyster"
-  latin: "Tradescantia spathacea"
-  notes: "Moses-in-the-cradle — the longer, blade-like Tradescantia. This has been with the wall since the beginning. Faced with very low light for the first ~8 months, it declined rapidly, leaving some space in its pot for other plants. Since getting grow lights, it's started growing well, and I'm now even starting to propagate it back into the pot. In the remaining space, I've planted a small-leaved variety that I'm pretty confident is Tradescantia 'Nanouk'."
+  latin: "Tradescantia spathacea 'Sitara'"
+  tags: ["ID to confirm"]
+  notes: "Moses-in-the-cradle — the longer, blade-like Tradescantia. This has been with the wall since the beginning. Faced with very low light for the first ~8 months, it declined rapidly, leaving some space in its pot for other plants. Since getting grow lights, it's started growing well, and I'm now even starting to propagate it back into the pot. In the remaining space, I've planted a small-leaved variety that I'm pretty confident is Tradescantia 'Nanouk'. The striped form is probably 'Sitara', also sold as 'Tricolor'."
   photos: [/img/living-wall/oyster-plant.jpg]
   drawing: /img/living-wall/drawings/oyster-plant.jpg
 
@@ -202,9 +204,11 @@
   latin: "Zamioculcas zamiifolia"
   notes: "One group of propagated plants, with at least one member in the wall (first photo) and the rest in a pot outside it (second photo)."
   photos: [/img/living-wall/zz-plant-wall.jpg, /img/living-wall/zz-plant.jpg]
+  drawing: /img/living-wall/drawings/zz-plant.jpg
 
 - row: "Unrecorded"
   common: "Ficus Audrey"
   latin: "Ficus benghalensis 'Audrey'"
   notes: "The big one reaching out of the left side of the wall. Second photo: its aerial root growing down inside the wall."
   photos: [/img/living-wall/ficus-audrey.jpg, /img/living-wall/ficus-audrey-aerial-root.jpg]
+  drawing: /img/living-wall/drawings/ficus-audrey.jpg

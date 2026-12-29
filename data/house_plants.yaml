@@ -2,9 +2,10 @@
 # /page/living-wall/. Same fields as living_wall.yaml (minus `row`).
 
 - common: "White Fittonia"
-  latin: "Fittonia albivenis"
+  latin: "Fittonia albivenis (Argyroneura Group)"
   notes: "Nerve plant with white-veined leaves, growing in its own pot."
   photos: [/img/living-wall/white-fittonia.jpg]
+  drawing: /img/living-wall/drawings/white-fittonia.jpg
 
 - common: "Hometree"
   qualifier: "(umbrella tree)"
@@ -12,56 +13,61 @@
   tags: ["ID to confirm"]
   notes: "The umbrella tree that is not in the living wall, and one of relatively few of my plants with a name of its own."
   photos: [/img/living-wall/hometree.jpg]
+  drawing: /img/living-wall/drawings/hometree.jpg
 
 - common: "Orchid"
-  latin: "Phalaenopsis sp."
+  latin: "Phalaenopsis hybrid"
   tags: ["ID to confirm"]
   notes: "Lives on the shelf under the living wall."
   photos: [/img/living-wall/orchid.jpg]
+  drawing: /img/living-wall/drawings/orchid.jpg
 
 - common: "Red Fittonia"
-  latin: "Fittonia albivenis"
+  latin: "Fittonia albivenis (Verschaffeltii Group)"
   notes: "The pink-veined version of the white Fittonia. First photo: sharing a planter with a Boston fern and a white Fittonia. Second photo: propagated plants."
   photos: [/img/living-wall/red-fittonia.jpg, /img/living-wall/red-fittonia-propagation.jpg]
+  drawing: /img/living-wall/drawings/red-fittonia.jpg
 
 - common: "Callisia"
-  latin: "Callisia sp."
+  latin: "Callisia repens 'Rosato'"
   tags: ["ID to confirm"]
-  notes: "A dense, trailing mat of small striped green and pink leaves."
+  notes: "A dense, trailing mat of small striped green and pink leaves. Probably 'Rosato'; 'Bianca' looks similar, and both are sometimes sold as 'Pink Lady'."
   photos: [/img/living-wall/callisia.jpg]
+  drawing: /img/living-wall/drawings/callisia.jpg
 
 - common: "Ctenanthe"
-  latin: "Ctenanthe setosa"
-  tags: ["ID to confirm"]
+  latin: "Ctenanthe setosa 'Grey Star'"
   notes: "Silvery leaves with dark veins and purple undersides."
   photos: [/img/living-wall/ctenanthe.jpg, /img/living-wall/ctenanthe-detail.jpg]
+  drawing: /img/living-wall/drawings/ctenanthe.jpg
 
 - common: "Dracaena"
-  latin: "Dracaena marginata"
-  tags: ["ID to confirm"]
+  latin: "Dracaena marginata 'Sunray'"
   notes: "Tufts of narrow yellow-striped leaves on bare, woody stems."
   photos: [/img/living-wall/dracaena.jpg, /img/living-wall/dracaena-detail.jpg]
+  drawing: /img/living-wall/drawings/dracaena.jpg
 
 - common: "Network Calathea"
   latin: "Goeppertia kegeljanii"
-  tags: ["ID to confirm"]
   notes: "Leaves covered in a fine grid of yellow-green lines."
   photos: [/img/living-wall/network-calathea.jpg, /img/living-wall/network-calathea-detail.jpg]
+  drawing: /img/living-wall/drawings/network-calathea.jpg
 
 - common: "Palm"
   latin: "Chamaedorea sp."
   tags: ["ID to confirm"]
-  notes: "A small clumping palm with several slim stems."
+  notes: "A small clumping palm with several slim stems. Probably a bamboo palm (Chamaedorea seifrizii)."
   photos: [/img/living-wall/palm.jpg, /img/living-wall/palm-detail.jpg]
+  drawing: /img/living-wall/drawings/palm.jpg
 
 - common: "Rattlesnake Plant"
   latin: "Goeppertia insignis"
-  tags: ["ID to confirm"]
   notes: "Long wavy leaves with dark spots on top and purple undersides."
   photos: [/img/living-wall/rattlesnake-plant.jpg, /img/living-wall/rattlesnake-plant-detail.jpg]
+  drawing: /img/living-wall/drawings/rattlesnake-plant.jpg
 
 - common: "Watermelon Peperomia"
   latin: "Peperomia argyreia"
-  tags: ["ID to confirm"]
   notes: "Striped like a watermelon rind, growing in a small glass terrarium."
   photos: [/img/living-wall/watermelon-peperomia.jpg]
+  drawing: /img/living-wall/drawings/watermelon-peperomia.jpg

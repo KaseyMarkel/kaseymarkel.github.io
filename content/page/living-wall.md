@@ -30,8 +30,6 @@ socialShare: false
 .lw-section > summary:hover { background: #28493a; }
 .lw-section > summary::after { content: "\25B8"; font-size: 14px; color: #a9cf9f; transition: transform .2s; }
 .lw-section[open] > summary::after { transform: rotate(90deg); }
-.lw-section > summary .lw-count { margin-left: auto; font-family: "Helvetica Neue", system-ui, sans-serif; font-size: 12px; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase; color: #a9cf9f; }
 .lw-section-body { padding: 4px 22px 24px; border-top: 1px solid #3d6b50; }
 .lw-section-body p, .lw-section-body li { color: #e6efe2; }
 .lw-section-body a { color: #a5dcff; }
@@ -46,7 +44,7 @@ socialShare: false
 
 House plants I grow, with an emphasis on my 1-square-meter mixed media living wall.
 
-{{< plant-section id="living-wall" title="Living Wall" meta="1 square meter" >}}
+{{< plant-section id="living-wall" title="Living Wall" >}}
 
 This is a 1 square meter living wall I designed and built. It's a fairly complex mixed media project, requiring a waterproof frame that contains many places for plants to live.
 
@@ -116,7 +114,7 @@ Here's the wall as of December 2026. The grow light now runs about 12 hours a da
 
 {{< /plant-section >}}
 
-{{< plant-section id="drip-wall" title="Drip Wall" meta="6 × 10 inches" >}}
+{{< plant-section id="drip-wall" title="Drip Wall" >}}
 
 This is a small desktop wall with water constantly running down it: an aquarium pump sits in a reservoir at the bottom and pushes water up behind the plants. It has been a pretty hard project, and it has not worked reliably.
 
@@ -143,7 +141,7 @@ This is a small desktop wall with water constantly running down it: an aquarium 
 
 {{< /plant-section >}}
 
-{{< plant-section id="moss-cubes" title="Moss Cubes" meta="4 inches a side" >}}
+{{< plant-section id="moss-cubes" title="Moss Cubes" >}}
 
 These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. I built them by following SerpaDesign's video, [DIY Mini Modular Moss Cubes](https://www.youtube.com/watch?v=EL9wxcP8pXo).
 
@@ -198,7 +196,7 @@ Here are the first four of mine, in December 2026.
 
 {{< /plant-section >}}
 
-{{< plant-section id="other-walls" title="Other People's Living Walls I Like" meta="4 walls" >}}
+{{< plant-section id="other-walls" title="Other People's Living Walls I Like" >}}
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
@@ -212,7 +210,7 @@ Here are the first four of mine, in December 2026.
 
 {{< /plant-section >}}
 
-The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of nearly every species in the living wall. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of every plant in the first two tables. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
 
 To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
 
