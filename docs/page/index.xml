@@ -1169,7 +1169,7 @@ html, body { overflow: hidden !important; background: #0d1620 !important; }
 &lt;p>I&amp;rsquo;ve had the immense fortune to be in the right place at the right time to learn the ancient art of glassblowing at a steeply discounted price.&lt;/p></description></item><item><title>Glass</title><link>https://kaseymarkel.com/page/thing-4/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaseymarkel.com/page/thing-4/</guid><description>&lt;p>I&amp;rsquo;ve had the immense fortune to be in the right place at the right time to learn the ancient art of glassblowing at a steeply discounted price.&lt;/p>
 &lt;h2>Furnace glass&lt;/h2>
 I first learned Furnace Glass in undergrad at one of the few schools that has a furnace studio that a random science major can just take classes at and then start using whenever it was free - so I ended up being an odd duck that usually works alone in an art style mostly performed in a team.
-&lt;p>Furnace glass still follows the basic process developed in ancient Rome: start with a pot of glowing golden liquid glass in the furnace, then use ~2m long metal rods and tubes to gather it, shape it, and blow it into hollow vessels.&lt;/p></description></item><item><title>Living Wall</title><link>https://kaseymarkel.com/page/living-wall/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaseymarkel.com/page/living-wall/</guid><description>&lt;style>
+&lt;p>Furnace glass still follows the basic process developed in ancient Rome: start with a pot of glowing golden liquid glass in the furnace, then use ~2m long metal rods and tubes to gather it, shape it, and blow it into hollow vessels.&lt;/p></description></item><item><title>House Plants</title><link>https://kaseymarkel.com/page/living-wall/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaseymarkel.com/page/living-wall/</guid><description>&lt;style>
 .living-wall-photo-grid {
  display: grid;
  grid-template-columns: repeat(2, 1fr);
@@ -1182,6 +1182,24 @@ I first learned Furnace Glass in undergrad at one of the few schools that has a 
  border-radius: 8px;
  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
+.living-wall-photo-grid figure { margin: 0; }
+.living-wall-photo-grid figcaption { font-size: 14px; line-height: 1.4; margin-top: 7px; opacity: .85; }
+.living-wall-photo-grid img { cursor: zoom-in; }
+.lw-section { border: 1px solid #3d6b50; border-radius: 12px; margin: 34px 0; background: #1f3b2c; color: #e6efe2; overflow: hidden; }
+.lw-section > summary {
+ cursor: pointer; padding: 18px 22px; font-family: 'Lora', serif; font-size: 20px; font-weight: 700; color: #f3f7ef;
+ display: flex; align-items: center; justify-content: space-between; gap: 14px; list-style: none;
+}
+.lw-section > summary::-webkit-details-marker { display: none; }
+.lw-section > summary:hover { background: #28493a; }
+.lw-section > summary::after { content: "\25B8"; font-size: 14px; color: #a9cf9f; transition: transform .2s; }
+.lw-section[open] > summary::after { transform: rotate(90deg); }
+.lw-section > summary .lw-count { margin-left: auto; font-family: "Helvetica Neue", system-ui, sans-serif; font-size: 12px; font-weight: 600;
+ letter-spacing: 0.14em; text-transform: uppercase; color: #a9cf9f; }
+.lw-section-body { padding: 4px 22px 24px; border-top: 1px solid #3d6b50; }
+.lw-section-body p, .lw-section-body li { color: #e6efe2; }
+.lw-section-body a { color: #a5dcff; }
+.lw-section + .lw-section { margin-top: -14px; }
 @media (max-width: 768px) {
  .living-wall-photo-grid {
  grid-template-columns: 1fr;
@@ -1191,16 +1209,7 @@ I first learned Furnace Glass in undergrad at one of the few schools that has a 
 
 
 
-&lt;p>This is a 1 square meter living wall I designed and built. It&amp;rsquo;s a fairly complex mixed media project, requiring a waterproof frame that contains many places for plants to live.&lt;/p>
-
-&lt;div class="living-wall-photo-grid">
- &lt;img src="https://kaseymarkel.com/img/PW1.jpg" alt="Living Wall">
- &lt;img src="https://kaseymarkel.com/img/PW2.jpg" alt="Living Wall design">
-&lt;/div>
-
-
-
-&lt;p>The basic design is a rectangular prism made of wood on 4 sides, plastic on one, and open on the 6th. On top and bottom there are two &amp;ldquo;buckets&amp;rdquo; - I water into the top bucket (generally 4-10 liters depending on the state of the soil), it slowly drips down through the wall thanks to a few dozen small holes in the 1x6 between that bucket and the main space, and drain excess out of the bottom bucket - it has a spigot so I can do so in a controlled fashion.&lt;/p></description></item><item><title>Mandarin</title><link>https://kaseymarkel.com/page/mandarin/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaseymarkel.com/page/mandarin/</guid><description>&lt;style>
+&lt;p>House plants I grow, with an emphasis on my 1-square-meter mixed media living wall.&lt;/p></description></item><item><title>Mandarin</title><link>https://kaseymarkel.com/page/mandarin/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kaseymarkel.com/page/mandarin/</guid><description>&lt;style>
 /* Hide header */
 .intro-header { display: none !important; }
 .header-section.has-img { display: none !important; }

@@ -1,0 +1,10 @@
+{{- /* Click-to-expand project section for /page/living-wall/ (living wall, drip
+       wall, moss cubes). Dark-green sibling of the plant-catalog tables; styles
+       are at the top of content/page/living-wall.md.
+       Params: id, title, meta (small text on the right). */ -}}
+<details class="lw-section" id="{{ .Get "id" }}">
+  <summary><span>{{ .Get "title" }}</span>{{ with .Get "meta" }}<span class="lw-count">{{ . }}</span>{{ end }}</summary>
+  <div class="lw-section-body">
+{{ .Page.RenderString (dict "display" "block") .Inner }}
+  </div>
+</details>

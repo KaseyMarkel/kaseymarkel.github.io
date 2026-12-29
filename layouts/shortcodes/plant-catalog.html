@@ -112,7 +112,7 @@
           {{- with $p.latin }}<div class="lw-latin">{{ . }}</div>{{ end }}
           {{- range $p.tags }}<span class="lw-tag">{{ . }}</span>{{ end }}
           {{- with $p.notes }}<div class="lw-note">{{ . }}</div>{{ end }}
-          {{- with $p.death }}<div class="lw-death"><b>Cause of death</b>{{ . }}</div>{{ end }}
+          {{- with $p.death }}<div class="lw-death"><b>{{ $p.death_label | default "Cause of death" }}</b>{{ . }}</div>{{ end }}
         </div>
       </div>
     {{- end }}
@@ -130,10 +130,10 @@
   ov.addEventListener("click", close);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
   document.addEventListener("click", function (e) {
-    var a = e.target.closest(".lw-catalog .lw-shot"); if (!a) return;
+    var a = e.target.closest(".lw-catalog .lw-shot"), img = a ? a.querySelector("img") : e.target.closest(".living-wall-photo-grid img");
+    if (!img) return;
     e.preventDefault();
-    var img = a.querySelector("img");
-    im.src = a.getAttribute("href"); im.alt = img ? img.alt : "";
+    im.src = a ? a.getAttribute("href") : img.getAttribute("src"); im.alt = img ? img.alt : "";
     ov.classList.add("open"); document.documentElement.style.overflow = "hidden";
   });
 })();

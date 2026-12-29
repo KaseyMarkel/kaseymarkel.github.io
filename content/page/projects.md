@@ -107,8 +107,8 @@ div[role="main"].container {
     </a>
     <a class="proj-card" href="/page/living-wall/">
       <div class="proj-icon">🌿</div>
-      <h3>Living Wall</h3>
-      <p>A one-square-metre mixed-media living wall I designed and built: a waterproof wooden frame with a self-watering bucket system feeding dozens of plants.</p>
+      <h3>House Plants</h3>
+      <p>House plants I grow, with an emphasis on my 1-square-meter mixed media living wall.</p>
       <div class="proj-tags"><span class="proj-tag t-build">Build</span></div>
     </a>
     <a class="proj-card" href="/page/wing-watchers-perch/">

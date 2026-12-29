@@ -1,5 +1,5 @@
 ---
-title: "Living Wall"
+title: "House Plants"
 slug: "living-wall"
 socialShare: false
 ---
@@ -18,6 +18,24 @@ socialShare: false
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
+.living-wall-photo-grid figure { margin: 0; }
+.living-wall-photo-grid figcaption { font-size: 14px; line-height: 1.4; margin-top: 7px; opacity: .85; }
+.living-wall-photo-grid img { cursor: zoom-in; }
+.lw-section { border: 1px solid #3d6b50; border-radius: 12px; margin: 34px 0; background: #1f3b2c; color: #e6efe2; overflow: hidden; }
+.lw-section > summary {
+  cursor: pointer; padding: 18px 22px; font-family: 'Lora', serif; font-size: 20px; font-weight: 700; color: #f3f7ef;
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; list-style: none;
+}
+.lw-section > summary::-webkit-details-marker { display: none; }
+.lw-section > summary:hover { background: #28493a; }
+.lw-section > summary::after { content: "\25B8"; font-size: 14px; color: #a9cf9f; transition: transform .2s; }
+.lw-section[open] > summary::after { transform: rotate(90deg); }
+.lw-section > summary .lw-count { margin-left: auto; font-family: "Helvetica Neue", system-ui, sans-serif; font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: #a9cf9f; }
+.lw-section-body { padding: 4px 22px 24px; border-top: 1px solid #3d6b50; }
+.lw-section-body p, .lw-section-body li { color: #e6efe2; }
+.lw-section-body a { color: #a5dcff; }
+.lw-section + .lw-section { margin-top: -14px; }
 @media (max-width: 768px) {
   .living-wall-photo-grid {
     grid-template-columns: 1fr;
@@ -26,12 +44,16 @@ socialShare: false
 </style>
 {{< /rawhtml >}}
 
+House plants I grow, with an emphasis on my 1-square-meter mixed media living wall.
+
+{{< plant-section id="living-wall" title="Living Wall" meta="1 square meter" >}}
+
 This is a 1 square meter living wall I designed and built. It's a fairly complex mixed media project, requiring a waterproof frame that contains many places for plants to live.
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW1.jpg" alt="Living Wall">
-  <img src="/img/PW2.jpg" alt="Living Wall design">
+  <img loading="lazy" src="/img/PW1.jpg" alt="Living Wall">
+  <img loading="lazy" src="/img/PW2.jpg" alt="Living Wall design">
 </div>
 {{< /rawhtml >}}
 
@@ -39,8 +61,8 @@ The basic design is a rectangular prism made of wood on 4 sides, plastic on one,
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW3.jpg" alt="Watering system">
-  <img src="/img/PW4.jpg" alt="Construction detail">
+  <img loading="lazy" src="/img/PW3.jpg" alt="Watering system">
+  <img loading="lazy" src="/img/PW4.jpg" alt="Construction detail">
 </div>
 {{< /rawhtml >}}
 
@@ -48,8 +70,8 @@ It's built with waterproof redwood, I used a friend's saw to get precise cuts si
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW5.jpg" alt="Redwood construction">
-  <img src="/img/PW6.jpg" alt="Plants growing">
+  <img loading="lazy" src="/img/PW5.jpg" alt="Redwood construction">
+  <img loading="lazy" src="/img/PW6.jpg" alt="Plants growing">
 </div>
 {{< /rawhtml >}}
 
@@ -57,7 +79,8 @@ This project has taught me a lot about horticulture, a subfield of plant biology
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW7.jpg" alt="Completed living wall">
+  <img loading="lazy" src="/img/PW7.jpg" alt="Completed living wall">
+  <figure><img loading="lazy" src="/img/living-wall/living-wall-early.jpg" alt="The living wall early on"><figcaption>Early days, August 2025</figcaption></figure>
 </div>
 {{< /rawhtml >}}
 
@@ -65,21 +88,21 @@ The wall has matured nicely. Here are some close-ups of the plants thriving in t
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW8.jpg" alt="Purple oxalis flowering in the living wall">
-  <img src="/img/PW9.jpg" alt="Begonia, kalanchoe, and bird's nest fern">
+  <img loading="lazy" src="/img/PW8.jpg" alt="Purple oxalis flowering in the living wall">
+  <img loading="lazy" src="/img/PW9.jpg" alt="Begonia, kalanchoe, and bird's nest fern">
 </div>
 {{< /rawhtml >}}
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW11.jpg" alt="Tropical foliage growing in the wall">
-  <img src="/img/PW12.jpg" alt="Drain spigot and moss terrariums below the wall">
+  <img loading="lazy" src="/img/PW11.jpg" alt="Tropical foliage growing in the wall">
+  <img loading="lazy" src="/img/PW12.jpg" alt="Drain spigot and moss terrariums below the wall">
 </div>
 {{< /rawhtml >}}
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW13.jpg" alt="Full living wall with grow lights">
+  <img loading="lazy" src="/img/PW13.jpg" alt="Full living wall with grow lights">
 </div>
 {{< /rawhtml >}}
 
@@ -87,13 +110,59 @@ Here's the wall as of December 2026. The grow light now runs about 12 hours a da
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW15.jpg" alt="Full living wall, December 2026">
+  <img loading="lazy" src="/img/PW15.jpg" alt="Full living wall, December 2026">
 </div>
 {{< /rawhtml >}}
 
-The lists below cover the plants in the wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with how each one died. They have photos of each plant, plus a pencil-style botanical sketch of every species in the wall. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+{{< /plant-section >}}
 
-To see where every plant in the wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
+{{< plant-section id="drip-wall" title="Drip Wall" meta="6 × 10 inches" >}}
+
+This is a small desktop wall with water constantly running down it: an aquarium pump sits in a reservoir at the bottom and pushes water up behind the plants. It has been a pretty hard project, and it has not worked reliably.
+
+**The build.** I drew up the design and had the box fabricated at TAP Plastics in May 2026. It is a watertight box of ⅛" clear cast acrylic, 6" wide, 10" high and 3" deep, open at the front except for a 3" lip across the bottom that makes the reservoir. A hole in the back lets the pump's power cable through. I learned some things with this version, like not to accidentally use white silicone instead of clear. I also designed a big one, 10" × 36", to build if this one grew well.
+
+**First planting: wild moss.** I initially seeded it with natural mosses, gathered in a sustainability-conscious fashion out in national forest land. Most of those did not do well, and I completely abandoned the project for a while after my rat ripped the plants apart.
+
+**Second planting: bought plants.** I have since tried plants from New England Herpetoculture, plus some of my own that I transplanted in, with moderate success.
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-planting.jpg" alt="Just planted, September 18, 2026"><figcaption>Just planted, September 18, 2026</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-week-1.jpg" alt="Six days later, September 24"><figcaption>Six days later, September 24</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-fungus.jpg" alt="The first round of fungus, October 1"><figcaption>The first round of fungus, October 1</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-october.jpg" alt="October 25"><figcaption>October 25</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-button-fern.jpg" alt="Button fern climbing out over the front, November 17"><figcaption>Button fern climbing out over the front, November 17</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-after-rat.jpg" alt="After a rat attack, November 25"><figcaption>After a rat attack, November 25</figcaption></figure>
+</div>
+{{< /rawhtml >}}
+
+**Water.** I found all of the original mosses in moving water, so I started with water from the same streams. When that ran out I switched to various bottled and distilled waters. I do slightly wonder whether the wrong water is killing things, but the plants seem mostly fine with it. I recently started dissolving a little fertilizer in the water, keeping it pretty light for now.
+
+**Fungus.** All three times I have planted this, there has been a really intense fungal period a couple of weeks in. The third time was recent: I layered in more New England Herpetoculture moss, which had been doing fairly well just sitting in a sealed, humid Ziploc bag. As of late December 2026 it is at the peak of the fungus and rot, but overall I think it looks promising, and hopefully it will fill in as a thick, satisfying layer.
+
+{{< /plant-section >}}
+
+{{< plant-section id="moss-cubes" title="Moss Cubes" meta="4 inches a side" >}}
+
+These are 4 × 4 × 4 inch clear acrylic cubes planted with moss. I have about eight of them. Photos are on the way.
+
+{{< /plant-section >}}
+
+The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of every species in the living wall. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+
+To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
 
 {{< plant-catalog >}}
 
+## Other living walls I like
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/other-downtown-sf-full.jpg" alt="Downtown San Francisco, April 2026, with the crew replanting it"><figcaption>Downtown San Francisco, April 2026, with the crew replanting it</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/other-downtown-sf.jpg" alt="A closer look at the downtown San Francisco wall"><figcaption>A closer look at the downtown San Francisco wall</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/other-sfmoma.jpg" alt="San Francisco Museum of Modern Art (SFMOMA), April 2026"><figcaption>San Francisco Museum of Modern Art (SFMOMA), April 2026</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/other-conservatory-of-flowers.jpg" alt="Conservatory of Flowers, San Francisco"><figcaption>Conservatory of Flowers, San Francisco</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/other-sfo.jpg" alt="San Francisco International Airport (SFO), July 2026"><figcaption>San Francisco International Airport (SFO), July 2026</figcaption></figure>
+</div>
+{{< /rawhtml >}}
