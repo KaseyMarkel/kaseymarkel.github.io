@@ -87,7 +87,7 @@ Here's the wall as of December 2026. The grow light now runs about 12 hours a da
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <img src="/img/PW14.jpg" alt="Full living wall, December 2026">
+  <img src="/img/PW15.jpg" alt="Full living wall, December 2026">
 </div>
 {{< /rawhtml >}}
 

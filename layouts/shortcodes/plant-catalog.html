@@ -1,5 +1,5 @@
 {{- /* Living-wall plant catalog. Reads data/living_wall.yaml and renders a
-       click-to-expand list of plant cards, grouped by row. Each card supports
+       click-to-expand list of plant cards, sorted alphabetically by common name. Each card supports
        a long note, any number of photos and an optional pencil-style drawing
        (drawn by Claude). Click a photo or drawing for an in-page lightbox
        (no new tab). */ -}}
@@ -18,10 +18,6 @@
   letter-spacing:0.14em; text-transform:uppercase; color:#5a7a52; }
 .lw-body { padding:4px 22px 24px; border-top:1px solid #e4ebde; }
 
-.lw-row-label { display:flex; align-items:baseline; gap:14px; margin:30px 0 12px; }
-.lw-row-label .n { font-family:'Lora',serif; font-size:13px; color:#5a7a52;
-  letter-spacing:0.16em; text-transform:uppercase; }
-.lw-row-label .rule { flex:1; height:1px; background:#c9d3c2; }
 
 .lw-card { display:flex; gap:24px; padding:20px 0 32px; border-bottom:1px solid #e4ebde; align-items:flex-start; }
 .lw-card:last-child { border-bottom:none; }
@@ -80,12 +76,14 @@
 <details class="lw-catalog">
   <summary><span>List of plants</span><span class="lw-count">{{ len .Site.Data.living_wall }} plants</span></summary>
   <div class="lw-body">
-    {{- $lastRow := "" -}}
-    {{- range $p := .Site.Data.living_wall -}}
-      {{- if ne $p.row $lastRow }}
-      <div class="lw-row-label"><span class="n">{{ $p.row }}</span><span class="rule"></span></div>
-      {{- $lastRow = $p.row -}}
-      {{- end }}
+    {{- /* Sort key ignores case and punctuation, so "Oval Fern" files under O. */ -}}
+    {{- $items := slice -}}
+    {{- range .Site.Data.living_wall -}}
+      {{- $key := printf "%s %s" .common (.qualifier | default "") | lower | replaceRE `[^a-z0-9 ]` "" -}}
+      {{- $items = $items | append (dict "key" $key "plant" .) -}}
+    {{- end -}}
+    {{- range sort $items "key" -}}
+      {{- $p := .plant }}
       <div class="lw-card{{ if $p.firefly }} firefly{{ end }}">
         <div class="lw-photos">
           {{- with $p.photos }}
