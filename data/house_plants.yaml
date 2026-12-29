@@ -23,3 +23,45 @@
   latin: "Fittonia albivenis"
   notes: "The pink-veined version of the white Fittonia. First photo: sharing a planter with a Boston fern and a white Fittonia. Second photo: propagated plants."
   photos: [/img/living-wall/red-fittonia.jpg, /img/living-wall/red-fittonia-propagation.jpg]
+
+- common: "Callisia"
+  latin: "Callisia sp."
+  tags: ["ID to confirm"]
+  notes: "A dense, trailing mat of small striped green and pink leaves."
+  photos: [/img/living-wall/callisia.jpg]
+
+- common: "Ctenanthe"
+  latin: "Ctenanthe setosa"
+  tags: ["ID to confirm"]
+  notes: "Silvery leaves with dark veins and purple undersides."
+  photos: [/img/living-wall/ctenanthe.jpg, /img/living-wall/ctenanthe-detail.jpg]
+
+- common: "Dracaena"
+  latin: "Dracaena marginata"
+  tags: ["ID to confirm"]
+  notes: "Tufts of narrow yellow-striped leaves on bare, woody stems."
+  photos: [/img/living-wall/dracaena.jpg, /img/living-wall/dracaena-detail.jpg]
+
+- common: "Network Calathea"
+  latin: "Goeppertia kegeljanii"
+  tags: ["ID to confirm"]
+  notes: "Leaves covered in a fine grid of yellow-green lines."
+  photos: [/img/living-wall/network-calathea.jpg, /img/living-wall/network-calathea-detail.jpg]
+
+- common: "Palm"
+  latin: "Chamaedorea sp."
+  tags: ["ID to confirm"]
+  notes: "A small clumping palm with several slim stems."
+  photos: [/img/living-wall/palm.jpg, /img/living-wall/palm-detail.jpg]
+
+- common: "Rattlesnake Plant"
+  latin: "Goeppertia insignis"
+  tags: ["ID to confirm"]
+  notes: "Long wavy leaves with dark spots on top and purple undersides."
+  photos: [/img/living-wall/rattlesnake-plant.jpg, /img/living-wall/rattlesnake-plant-detail.jpg]
+
+- common: "Watermelon Peperomia"
+  latin: "Peperomia argyreia"
+  tags: ["ID to confirm"]
+  notes: "Striped like a watermelon rind, growing in a small glass terrarium."
+  photos: [/img/living-wall/watermelon-peperomia.jpg]

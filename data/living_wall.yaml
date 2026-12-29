@@ -46,8 +46,8 @@
   common: "Umbrella plant"
   qualifier: "(short petioles)"
   latin: "Schefflera arboricola"
-  notes: "Same family, more compact leaf stalks. Since cut back to a bare stem, which is now pushing out new short-stalked shoots (second photo, Dec 2026)."
-  photos: [/img/living-wall/plant5.jpg, /img/living-wall/umbrella-short-cut-back.jpg]
+  notes: "Same family, more compact leaf stalks. Since cut back to a bare stem, which is now pushing out new short-stalked shoots (second and third photos, Dec 2026)."
+  photos: [/img/living-wall/plant5.jpg, /img/living-wall/umbrella-short-cut-back.jpg, /img/living-wall/umbrella-short-new-shoots.jpg]
   drawing: /img/living-wall/drawings/umbrella-short-cut.jpg
 
 - row: "Row 2"
@@ -74,8 +74,8 @@
 - row: "Row 3"
   common: "Polka Dot Begonia"
   latin: "Begonia maculata"
-  notes: "Silver-spotted angel-wing leaves, red undersides."
-  photos: [/img/living-wall/plant2.jpg, /img/living-wall/polka-dot-begonia-flower.jpg]
+  notes: "Silver-spotted angel-wing leaves, red undersides. After the flowers: new leaves coming in bronze, and the red underside of a big leaf (Dec 2026)."
+  photos: [/img/living-wall/plant2.jpg, /img/living-wall/polka-dot-begonia-flower.jpg, /img/living-wall/polka-dot-begonia-new-leaf.jpg, /img/living-wall/polka-dot-begonia-underside.jpg]
   drawing: /img/living-wall/drawings/polka-dot-begonia.jpg
 
 - row: "Row 3"
@@ -95,8 +95,8 @@
 - row: "Row 3"
   common: "Syngonium"
   latin: "Syngonium podophyllum"
-  notes: "A whole cluster of them."
-  photos: [/img/living-wall/plant8.jpg]
+  notes: "A whole cluster of them. Second photo: a pink leaf, Dec 2026."
+  photos: [/img/living-wall/plant8.jpg, /img/living-wall/syngonium-pink.jpg]
   drawing: /img/living-wall/drawings/syngonium.jpg
 
 - row: "Row 3"
@@ -202,3 +202,9 @@
   latin: "Zamioculcas zamiifolia"
   notes: "One group of propagated plants, with at least one member in the wall (first photo) and the rest in a pot outside it (second photo)."
   photos: [/img/living-wall/zz-plant-wall.jpg, /img/living-wall/zz-plant.jpg]
+
+- row: "Unrecorded"
+  common: "Ficus Audrey"
+  latin: "Ficus benghalensis 'Audrey'"
+  notes: "The big one reaching out of the left side of the wall. Second photo: its aerial root growing down inside the wall."
+  photos: [/img/living-wall/ficus-audrey.jpg, /img/living-wall/ficus-audrey-aerial-root.jpg]

@@ -145,7 +145,28 @@ This is a small desktop wall with water constantly running down it: an aquarium 
 
 {{< plant-section id="moss-cubes" title="Moss Cubes" meta="4 inches a side" >}}
 
-These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. Here are the first three, in December 2026.
+These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. I built them by following SerpaDesign's video, [DIY Mini Modular Moss Cubes](https://www.youtube.com/watch?v=EL9wxcP8pXo).
+
+**How they're built**, from the bottom up:
+
+1. **Container.** A clear acrylic display cube with a lid and a few small ventilation holes drilled in the front.
+2. **Sand.** A thin layer on the bottom. It acts as a false bottom: a small water reservoir kept separate from everything above it.
+3. **Substrate.** A mix of coco fiber, sphagnum moss, aqua soil, charcoal and sand. It stays moist and keeps the humidity up without getting compacted.
+4. **Wood or rocks.** Optional, for the scenery. Big pieces are easiest to place before the sand and substrate go in.
+5. **Moss.** Watered first so it springs back to life, then set on top. Taller mosses go at the back and shorter ones at the front, so it reads like a tiny landscape.
+
+SerpaDesign makes nine of them and builds a lit wooden shelf to hold them all.
+
+Here are the first four of mine, in December 2026.
+
+**Broken Tree**
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/cube-broken-tree-front.jpg" alt="Broken Tree moss cube from the front"><figcaption>From the front, with the sand and substrate layers visible</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-broken-tree-top.jpg" alt="Broken Tree moss cube from the top"><figcaption>From the top</figcaption></figure>
+</div>
+{{< /rawhtml >}}
 
 **Fallen Tree**
 
