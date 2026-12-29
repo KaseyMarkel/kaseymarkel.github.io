@@ -183,7 +183,105 @@ def pep():
     for i in range(9): s.stem([(450,1045),(405+i*11,1064),(380+i*18,1084)],1.6,'a08a66',taper=.3)
     s.shape([(415,1048),(485,1048)],12,ov(.4,.4),lambda u,v,x:C('8f6a4c'),hl=.1)
     s.save(OUT+'watermelon-peperomia.jpg','Peperomia argyreia','Watermelon Peperomia')
-J=dict(zz=zz,ficus=ficus,wf=lambda:fittonia('white-fittonia','3f7a45','eef1e2','a9a884','White Fittonia',3,'6fa060'),rf=lambda:fittonia('red-fittonia','4d6f38','e0566a','b57a66','Red Fittonia',33,'8a7a48'),hometree=hometree,orchid=orchid,callisia=callisia,cten=cten,drac=drac,network=network,palm=palm,rattle=rattle,pep=pep)
+def kal():
+    s=Sk(13)
+    def lf(b):
+        b=C(b);return lambda u,v,x:mix(mix(np.broadcast_to(b,u.shape+(3,)),C('8fb27a'),line(mid(v,x),1.6*(1.1-u))*.55),C('8a4b42'),np.clip((np.abs(v)-.90)*10,0,1)*.45)
+    sp=lambda u:np.where(u<.62,.20+.80*np.sin(np.clip(u/.62,0,1)*pi/2)**1.7,np.sqrt(np.clip(1-((u-.62)/.38)**2,0,1)))
+    A=[(450,1060),(445,860),(455,640),(450,400)];s.stem(A,12,'7c8a5a','86a05e',.5)
+    U=[(A,1),([(450,650),(400,540),(320,470),(290,350)],1),([(452,650),(520,540),(600,480),(625,360)],1)]
+    for P,_ in U[1:]: s.stem(P,6,'7f9a5a','93ad68',.6)
+    L=[(.80,180,95),(.80,0,95),(.66,160,150),(.66,22,150),(.50,192,205),(.50,-10,205),(.36,152,235),(.36,30,235),(.20,196,225),(.20,-14,225)]
+    for i,(t,a,l) in enumerate(L):
+        p,_=bez(A,t);s.shape(leafpts(*p,a,l,10 if a>90 else -10),l*.33,sp,lf(['3f6f47','47794c','396742'][i%3]),wav=.05,wn=6,hl=.42)
+    def fl(x,y,r,o,b):
+        for k in range(4): s.shape(leafpts(x,y,o+90*k,r),r*.37,ov(.7,.45),lambda u,v,z:mix(np.broadcast_to(C(b),u.shape+(3,)),C('8e1630'),line(mid(v,z),.8)*.5+np.exp(-u/.12)*.5),hl=.3,shadow=.2)
+        s.shape([(x-4,y),(x+4,y)],4,ov(.4,.4),lambda u,v,z:C('f0c45a'),hl=.1)
+    for (P,_),R in zip(U,(105,82,82)):
+        cx,cy=P[-1];pts=[]
+        for k in range(15 if R>100 else 10):
+            q=k*2.399;rr=R*np.sqrt((k+.4)/(15 if R>100 else 10));pts.append((cx+rr*cos(q),cy-35+rr*.72*sin(q)))
+        for x,y in pts: s.stem([(cx,cy+45),((cx+x)/2,(cy+y)/2+22),(x,y)],2,'8aa35e',taper=.8)
+        for i,(x,y) in enumerate(sorted(pts,key=lambda z:z[1])):
+            if i%6==5: s.shape(leafpts(x,y+12,90,28),7,ov(.5,.6),lambda u,v,z:C('c22a45'))
+            else: fl(x,y,29,s.r.uniform(0,90),['d2264a','c61f40','dc3a58'][i%3])
+    for i in range(8): s.stem([(450,1055),(410+i*12,1072),(388+i*18,1086)],1.6,'a08a66',taper=.3)
+    s.save(OUT+'kalanchoe.jpg','Kalanchoe blossfeldiana','Kalanchoe')
+def passion():
+    s=Sk(14);pu=C('8a3f9a')
+    def lf(b):
+        b=C(b)
+        def f(u,v,x):
+            c=mix(np.broadcast_to(b,u.shape+(3,)),C('8d5a9c'),.16+.12*np.sin(u*31+v*9));c=mix(c,C('9a55a8'),line(pinn(u,v,x,6,slope=.4),1.3)*.7)
+            c=mix(c,pu,np.clip((np.abs(v)-.86)*8,0,1)*.9);return mix(c,C('8f489e'),line(mid(v,x),2.6*(1.2-u)))
+        return f
+    env=ov(.55,.8);T=6
+    pr=lambda u:env(u)*(1-.24*((u*T)%1)**1.3*(u>.12)*(u<.95))
+    def leaf(x,y,a,l,b,bend,w=.27):
+        P=leafpts(x,y,a,l,bend)
+        for k in range(int(l*.42)):              # fringe of purple hairs
+            u=s.r.uniform(.03,.98);p,an=bez(P,u);sg=s.r.choice((-1,1));h=l*w*float(pr(np.array(u)));q=pol(*p,an+sg*90,h*.93);s.stem([q,pol(*q,an+sg*s.r.uniform(45,95),s.r.uniform(8,13))],.8,'8a3f9a',taper=.4,shadow=0)
+        s.shape(P,l*w,pr,lf(b),hl=.24)
+    A=[(450,1060),(440,900),(455,700),(450,430)];s.stem(A,10,'7a4a80','8f55a0',.6)
+    B=[([(447,900),(370,850),(290,830),(235,770)],.8),([(450,860),(540,810),(620,790),(680,725)],.8)]
+    for P,_ in B: s.stem(P,6,'7a4a80','8f55a0',.7)
+    G_=['4f7f48','578a4e','487542']
+    for i,(t,a,l) in enumerate([(.18,198,190),(.16,-16,190),(.42,186,270),(.42,-6,270),(.58,152,275),(.58,28,275),(.76,172,235),(.76,10,235),(.90,128,215),(.90,52,215)]):
+        p,_=bez(A,t);leaf(*p,a,l,G_[i%3],12 if a>90 else -12)
+    for P,_ in B:
+        p,_=bez(P,1)
+        for a in(190,-10,140,40,90): leaf(*p,a,120 if a!=90 else 95,G_[a%3],6 if a>90 else -6)
+    p,_=bez(A,1)
+    for a in(205,-25,115,65): leaf(*p,a,135,'5d7a52',8 if a>90 else -8)
+    for a in(75,105,90): s.shape(leafpts(*p,a,82),13,ov(.6,.8),lambda u,v,x:mix(np.broadcast_to(C('8d3f9e'),u.shape+(3,)),C('6a2a7a'),line(mid(v,x),1.2)*.6))
+    for i in range(8): s.stem([(450,1055),(410+i*12,1072),(388+i*18,1086)],1.6,'a08a66',taper=.3)
+    s.save(OUT+'purple-passion.jpg','Gynura aurantiaca','Purple Passion')
+def prayer():
+    s=Sk(15)
+    def f(u,v,x):
+        n=7;a=np.abs(v);q=(u-.30*a*.6-.12*a*a)*n+.5*(v>0);fr=np.abs(q%1-.5)
+        c=mix(np.broadcast_to(C('4f8a45'),u.shape+(3,)),C('86b562'),np.clip((a-.62)*2.2,0,1)*.6)
+        c=mix(c,C('24472f'),np.clip((.36-fr)*9,0,1)*np.clip((.74-a+.10*np.sin(q*6.28))*7,0,1)*.9)
+        c=mix(c,C('a9cc6a'),np.exp(-(a/.13)**2)*.85);c=mix(c,C('c3dc84'),line((.5-fr)*x['len']/n,1.25)*(a<.94)*.95)
+        return mix(c,C('d3e597'),line(mid(v,x),2.4*(1.2-u)))
+    und=lambda u,v,x:mix(mix(np.broadcast_to(C('a9b79a'),u.shape+(3,)),C('8a9a80'),line(pinn(u,v,x,9),.7)*.6),C('8a9a80'),line(mid(v,x),2))
+    L=[(270,560,140,235,0),(620,540,42,235,0),(445,430,95,250,0),(190,790,186,150,0),(715,770,-8,155,0),(330,400,125,190,1),(585,390,62,190,0),(330,720,165,235,0),(580,710,18,235,0),(455,640,88,240,0),(330,900,205,195,0),(585,900,-26,195,0),(455,830,262,190,0)]
+    for x,y,a,l,b in L: s.stem([(450+(x-450)*.12,1058),(450+(x-450)*.5,900),(x,y)],5,'8a6a55','8fae5c',.75)
+    s.stem([(455,1040),(490,700),(500,420),(520,170)],3.2,'93ad68',taper=.7)
+    for x,y,a,l,b in L: s.shape(leafpts(x,y,a,l,-7 if a>90 else 7),l*.31,ov(.42,.42),und if b else f,wav=.012,wn=3,hl=.24)
+    s.shape(leafpts(512,215,80,60),7,ov(.5,.7),green('a5bd7a','d0dfa5',3));s.shape(leafpts(518,170,100,52),6,ov(.5,.7),green('b5c98c','d0dfa5',3))
+    for a in(20,75,150,215,300): s.shape(leafpts(548,180,a,34),11,ov(.7,.45),lambda u,v,x:mix(np.broadcast_to(C('efeaf2'),u.shape+(3,)),C('a78cc4'),line(mid(v,x),1.5)*.6*(u<.6)),hl=.2)
+    for i in range(8): s.stem([(450,1052),(410+i*12,1070),(388+i*18,1086)],1.6,'a08a66',taper=.3)
+    s.save(OUT+'prayer-plant.jpg','Maranta leuconeura','Prayer Plant')
+def sundew():
+    s=Sk(16);st=lambda u:np.where(u<.45,.42+.1*u,np.clip(.46+(u-.45)*3.2,0,1))*np.sqrt(np.clip(1-np.clip((u-.88)/.12,0,1)**2,0,1))
+    lf=lambda u,v,x:mix(mix(np.broadcast_to(C('8fb04a'),u.shape+(3,)),C('c07a48'),np.clip((u-.5)*1.4,0,1)*.45),C('b9cf78'),line(mid(v,x),1.5)*.7)
+    def drop(x,y,r): s.shape([(x-r,y),(x+r,y)],r,lambda u:np.sqrt(np.clip(1-(2*u-1)**2,0,1)),lambda u,v,z:mix(np.broadcast_to(C('c8385a'),u.shape+(3,)),C('ffffff'),np.exp(-((u-.35)**2+(v+.35)**2)/.05)),hl=0,shadow=0,hat=0)
+    def leaf(P,w=13):
+        for front in(0,1):
+            if front: s.shape(P,w,st,lf,hl=.25)
+            for k in range(30 if not front else 13):
+                u=s.r.uniform(.47,.99);p,a=bez(P,u);sg=s.r.choice((-1,1))
+                if front: q=pol(*p,a+90,s.r.uniform(-.6,.6)*w);e=pol(*q,a+s.r.uniform(-60,60),s.r.uniform(6,11))
+                else: q=pol(*p,a+sg*90,w*.8);e=pol(*q,a+sg*s.r.uniform(45,95),s.r.uniform(15,25))
+                s.stem([q,e],.95,'b8405a',taper=.6,shadow=0);drop(*e,2.7)
+    F=[[(455,930),(470,650),(500,420),(590,330)],[(445,930),(420,600),(300,320),(255,180)]]
+    for P in F: s.stem(P,4.2,'8aa04e','a88a50',.6)
+    LV=[(172,300,40),(8,300,-40),(150,370,30),(30,370,-30),(128,400,22),(52,400,-22),(108,440,12),(72,430,-12),(198,250,40),(-18,250,-40),(90,370,8)]
+    for a,l,b in LV:
+        x,y=450+10*cos(radians(a)),942-5*sin(radians(a));e=pol(x,y,a,l);dr=60*abs(cos(radians(a)))
+        leaf([(x,y),pol(x,y,a+b*.7,l*.4),pol(x,y,a+b*.7,l*.85),(e[0],e[1]+dr)])
+    leaf([(470,935),(600,760),(760,640),(700,560)],12)
+    for a in range(200,345,20): s.shape(leafpts(450,945,a,70),9,ov(.8,.4),lf)
+    for P in F:
+        for k,t in enumerate((.72,.79,.86,.93,1)):
+            p,a=bez(P,t);s.shape(leafpts(*p,a+(48 if k%2 else -48),30-2*k),8,ov(.6,.6),green('93a85a','c98aa0',3),hl=.3)
+    p,_=bez(F[1],.90);x,y=p[0]+34,p[1]-6;s.stem([tuple(p),(x,y)],2.6,'a88a50')
+    for k in range(5): s.shape(leafpts(x,y,18+72*k,58),23,lambda u:np.clip(u*1.5,0,1)**.8*np.sqrt(np.clip(1-np.clip((u-.62)/.38,0,1)**2,0,1)),lambda u,v,z:mix(mix(np.broadcast_to(C('d96fc0'),u.shape+(3,)),C('b2479c'),line(pinn(u,v,z,7,slope=.9),.5)*.4),C('f4d3ea'),np.exp(-u/.13)),hl=.3)
+    for k in range(5): e=pol(x,y,54+72*k,14);s.stem([(x,y),e],1.2,'e8d06a',shadow=0);s.shape([(e[0]-4,e[1]),(e[0]+4,e[1])],3.5,ov(.4,.4),lambda u,v,z:C('eec94e'),hl=.1)
+    for i in range(9): s.stem([(450,955),(405+i*11,1000),(385+i*16,1050+s.r.uniform(-8,16))],1.7,'5a4a3a',taper=.3)
+    s.save(OUT+'sundew.jpg','Drosera capensis','Sundew')
+J=dict(zz=zz,ficus=ficus,wf=lambda:fittonia('white-fittonia','3f7a45','eef1e2','a9a884','White Fittonia',3,'6fa060'),rf=lambda:fittonia('red-fittonia','4d6f38','e0566a','b57a66','Red Fittonia',33,'8a7a48'),hometree=hometree,orchid=orchid,callisia=callisia,cten=cten,drac=drac,network=network,palm=palm,rattle=rattle,pep=pep,kal=kal,passion=passion,prayer=prayer,sundew=sundew)
 if __name__=='__main__':
     from multiprocessing import Pool
     ks=sys.argv[1:] or list(J)

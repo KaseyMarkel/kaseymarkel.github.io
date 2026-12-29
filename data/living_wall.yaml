@@ -38,7 +38,7 @@
 - row: "Bottom row"
   common: "Button Fern"
   latin: "Pellaea rotundifolia"
-  notes: "Small, round to oval leaflets on wiry stems. Listed as \"oval fern\" until I identified it in Dec 2026."
+  notes: "Small, round to oval leaflets on wiry stems."
   photos: [/img/living-wall/plant4.jpg]
   drawing: /img/living-wall/drawings/button-fern.jpg
 
@@ -53,7 +53,7 @@
 - row: "Row 2"
   common: "Croton 'Petra'"
   latin: "Codiaeum variegatum 'Petra'"
-  notes: "Not 'Joseph's coat' after all: it's 'Petra'. Broad green leaves with a yellow midrib and gold speckles; 'Petra' can color up orange and red in brighter light."
+  notes: "Broad green leaves with a yellow midrib and gold speckles; 'Petra' can color up orange and red in brighter light."
   photos: [/img/living-wall/croton.jpg]
   drawing: /img/living-wall/drawings/croton.jpg
 
@@ -110,7 +110,7 @@
 - row: "Row 3"
   common: "Heartleaf Philodendron"
   latin: "Philodendron hederaceum"
-  notes: "Small, heart-shaped leaves. Listed here as \"small-leaf philodendron\" until Dec 2026."
+  notes: "Small, heart-shaped leaves."
   photos: [/img/living-wall/heartleaf-philodendron.jpg]
   drawing: /img/living-wall/drawings/heartleaf-philodendron.jpg
 
@@ -118,7 +118,7 @@
   common: "Tradescantia 'Nanouk'"
   latin: "Tradescantia cerinthoides 'Nanouk'"
   tags: ["ID to confirm"]
-  notes: "Pink, cream and green striped leaves. Listed as wandering dude until Dec 2026; probably 'Nanouk', with better photos to come."
+  notes: "Pink, cream and green striped leaves. Probably 'Nanouk', with better photos to come."
   photos: [/img/living-wall/plant24.jpg, /img/living-wall/plant23.jpg]
   drawing: /img/living-wall/drawings/tradescantia-nanouk.jpg
 
@@ -179,15 +179,15 @@
 - row: "Row 6"
   common: "Bird's Nest Fern"
   latin: "Asplenium nidus"
-  notes: "Glossy, ripple-edged fronds in a rosette. First photo is from early on, second is Dec 2026."
+  notes: "Glossy, ripple-edged fronds in a rosette. First photo is from early 2025, right when I built the living wall; second is Dec 2026."
   photos: [/img/living-wall/birds-nest-fern-early.jpg, /img/living-wall/birds-nest-fern.jpg]
   drawing: /img/living-wall/drawings/birds-nest-fern.jpg
 
 - row: "Row 6"
   common: "Selaginella"
   latin: "Selaginella sp."
-  notes: "Low, mossy, fern-ally ground cover. A new addition June 2026, I've always wanted to grow this early-diverged plant and am excited to try doing so. Placed in a hand-sewn add-on fabric pot in the shade of a vigorously-growing Ficus Audrey."
-  photos: [/img/living-wall/plant16.jpg]
+  notes: "Low, mossy, fern-ally ground cover. A new addition June 2026, I've always wanted to grow this early-diverged plant and am excited to try doing so. Placed in a hand-sewn add-on fabric pot in the shade of a vigorously-growing Ficus Audrey. Second photo: a bright lime green one in my Neon moss cube, Dec 2026."
+  photos: [/img/living-wall/plant16.jpg, /img/living-wall/cube-neon-front-1.jpg]
   drawing: /img/living-wall/drawings/selaginella.jpg
 
 - row: "Row 6"

@@ -120,9 +120,15 @@ This is a small desktop wall with water constantly running down it: an aquarium 
 
 **The build.** I drew up the design and had the box fabricated at TAP Plastics in May 2026. It is a watertight box of ⅛" clear cast acrylic, 6" wide, 10" high and 3" deep, open at the front except for a 3" lip across the bottom that makes the reservoir. A hole in the back lets the pump's power cable through. I learned some things with this version, like not to accidentally use white silicone instead of clear. I also designed a big one, 10" × 36", to build if this one grew well.
 
-**First planting: wild moss.** I initially seeded it with natural mosses, gathered in a sustainability-conscious fashion out in national forest land. Most of those did not do well, and I completely abandoned the project for a while after my rat ripped the plants apart.
+**First planting: wild moss.** I initially seeded it with natural mosses, gathered in a sustainability-conscious fashion out in national forest land. Most of those did not do well, and I completely abandoned the project for a while after one of my rats, Click, ripped the plants apart.
 
-**Second planting: bought plants.** I have since tried plants from New England Herpetoculture, plus some of my own that I transplanted in, with moderate success.
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-wild-moss.jpg" alt="The original wild moss, from the first planting"><figcaption>The original wild moss, from the first planting</figcaption></figure>
+</div>
+{{< /rawhtml >}}
+
+**Second planting: bought plants.** I have since tried plants from New England Herpetoculture, plus some of my own that I transplanted in, with moderate success. My other rat, Drag, attacked this one in November.
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
@@ -131,7 +137,8 @@ This is a small desktop wall with water constantly running down it: an aquarium 
   <figure><img loading="lazy" src="/img/living-wall/drip-wall-fungus.jpg" alt="The first round of fungus, October 1"><figcaption>The first round of fungus, October 1</figcaption></figure>
   <figure><img loading="lazy" src="/img/living-wall/drip-wall-october.jpg" alt="October 25"><figcaption>October 25</figcaption></figure>
   <figure><img loading="lazy" src="/img/living-wall/drip-wall-button-fern.jpg" alt="Button fern climbing out over the front, November 17"><figcaption>Button fern climbing out over the front, November 17</figcaption></figure>
-  <figure><img loading="lazy" src="/img/living-wall/drip-wall-after-rat.jpg" alt="After a rat attack, November 25"><figcaption>After a rat attack, November 25</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-after-rat.jpg" alt="After Drag attacked, November 25"><figcaption>After Drag attacked, November 25</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/drip-wall-december.jpg" alt="December 29, 2026"><figcaption>December 29, 2026</figcaption></figure>
 </div>
 {{< /rawhtml >}}
 
@@ -143,7 +150,7 @@ This is a small desktop wall with water constantly running down it: an aquarium 
 
 {{< plant-section id="moss-cubes" title="Moss Cubes" >}}
 
-These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. I built them by following SerpaDesign's video, [DIY Mini Modular Moss Cubes](https://www.youtube.com/watch?v=EL9wxcP8pXo).
+These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. A couple of them have *Selaginella* growing in them. I built them by following SerpaDesign's video, [DIY Mini Modular Moss Cubes](https://www.youtube.com/watch?v=EL9wxcP8pXo).
 
 **How they're built**, from the bottom up:
 
@@ -179,7 +186,7 @@ Here are the first four of mine, in December 2026.
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
-  <figure><img loading="lazy" src="/img/living-wall/cube-neon-front-1.jpg" alt="Neon moss cube, focused on the back"><figcaption>From the front, focused on the back</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-neon-front-1.jpg" alt="Neon moss cube, focused on the back"><figcaption>From the front, focused on the bright lime green <em>Selaginella</em> at the back</figcaption></figure>
   <figure><img loading="lazy" src="/img/living-wall/cube-neon-front-2.jpg" alt="Neon moss cube, focused on the front"><figcaption>From the front, focused on the moss in front</figcaption></figure>
   <figure><img loading="lazy" src="/img/living-wall/cube-neon-top.jpg" alt="Neon moss cube from the top"><figcaption>From the top</figcaption></figure>
 </div>
@@ -210,7 +217,7 @@ Here are the first four of mine, in December 2026.
 
 {{< /plant-section >}}
 
-The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of every plant in the first two tables. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of each one. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
 
 To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
 

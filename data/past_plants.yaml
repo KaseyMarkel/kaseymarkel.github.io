@@ -17,12 +17,14 @@
   notes: "Succulent with red flowers, from Home Depot."
   death: "I believe it was not getting nearly enough light. Towards the tail end of its life I think it was getting the full 1,000 FC, but earlier on it was more like 250 FC. I think it just wants some actual sunlight: I've seen some very happy ones outdoors. My best guess is that it demands at least several thousand FC to stay happy and healthy."
   photos: [/img/living-wall/kalanchoe.jpg]
+  drawing: /img/living-wall/drawings/kalanchoe.jpg
 
 - common: "Purple Passion"
   latin: "Gynura aurantiaca"
   notes: "Added June 2026. Adaxial leaf surfaces are green with purple trichomes, which makes for a cool optical effect depending on the angle of incidence looking at the leaf."
   death: "Died relatively fast. It was in a small pot that was kind of hanging, suspended in the wall, and it just dehydrated. I couldn't recover it. I think I was traveling at the time."
   photos: [/img/living-wall/plant21.jpg]
+  drawing: /img/living-wall/drawings/purple-passion.jpg
 
 - common: "Prayer Plant"
   latin: "Maranta leuconeura"
@@ -31,10 +33,12 @@
   death_label: "What happened"
   death: "They were doing well for a while, and I'm not sure why they started doing badly. I pruned them a bunch and ended up giving them away to an area that had much more sun. They did really well and started flowering over there."
   photos: [/img/living-wall/prayer-plant.jpg, /img/living-wall/prayer-plant-flower.jpg]
+  drawing: /img/living-wall/drawings/prayer-plant.jpg
 
 - common: "Sundew"
   latin: "Drosera capensis"
   tags: ["ID to confirm"]
-  notes: "A carnivorous plant with sticky leaves. Photos from August 2026: my rat taking an interest, and in flower a few days later."
-  death: "I'm not sure. It took some damage from my rat, but I also think it had some fungus growing in the roots. I tried to keep it consistently damp, but maybe should have changed out the water more often. Eventually it looked like it had a kind of root rot. It did flower shortly before it died, which I thought might be a stress flower."
+  notes: "A carnivorous plant with sticky leaves. Photos from August 2026: my rat Click taking an interest, and in flower a few days later."
+  death: "I'm not sure. It took some damage from Click, but I also think it had some fungus growing in the roots. I tried to keep it consistently damp, but maybe should have changed out the water more often. Eventually it looked like it had a kind of root rot. It did flower shortly before it died, which I thought might be a stress flower."
   photos: [/img/living-wall/drosera-rat.jpg, /img/living-wall/drosera-flower.jpg]
+  drawing: /img/living-wall/drawings/sundew.jpg
