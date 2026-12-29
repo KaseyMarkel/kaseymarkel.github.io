@@ -145,17 +145,39 @@ This is a small desktop wall with water constantly running down it: an aquarium 
 
 {{< plant-section id="moss-cubes" title="Moss Cubes" meta="4 inches a side" >}}
 
-These are 4 × 4 × 4 inch clear acrylic cubes planted with moss. I have about eight of them. Photos are on the way.
+These are 4 × 4 × 4 inch clear acrylic cubes planted with moss and other small plants. I have about eight of them, each named after what is growing inside. Here are the first three, in December 2026.
+
+**Fallen Tree**
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/cube-fallen-tree.jpg" alt="Fallen Tree moss cube from the front"><figcaption>From the front</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-fallen-tree-marchantia.jpg" alt="Marchantia in the Fallen Tree moss cube"><figcaption><em>Marchantia</em>, the bright green liverwort on the left</figcaption></figure>
+</div>
+{{< /rawhtml >}}
+
+**Neon**
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/cube-neon-front-1.jpg" alt="Neon moss cube, focused on the back"><figcaption>From the front, focused on the back</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-neon-front-2.jpg" alt="Neon moss cube, focused on the front"><figcaption>From the front, focused on the moss in front</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-neon-top.jpg" alt="Neon moss cube from the top"><figcaption>From the top</figcaption></figure>
+</div>
+{{< /rawhtml >}}
+
+**Vascularis**
+
+{{< rawhtml >}}
+<div class="living-wall-photo-grid">
+  <figure><img loading="lazy" src="/img/living-wall/cube-vascularis-top.jpg" alt="Vascularis moss cube from the top"><figcaption>From the top</figcaption></figure>
+  <figure><img loading="lazy" src="/img/living-wall/cube-vascularis-roots.jpg" alt="Roots in the Vascularis moss cube"><figcaption>Root detail, with fine root hairs in the humid air</figcaption></figure>
+</div>
+{{< /rawhtml >}}
 
 {{< /plant-section >}}
 
-The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of every species in the living wall. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
-
-To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
-
-{{< plant-catalog >}}
-
-## Other living walls I like
+{{< plant-section id="other-walls" title="Other People's Living Walls I Like" meta="4 walls" >}}
 
 {{< rawhtml >}}
 <div class="living-wall-photo-grid">
@@ -166,3 +188,11 @@ To see where every plant in the living wall sits on the land-plant family tree, 
   <figure><img loading="lazy" src="/img/living-wall/other-sfo.jpg" alt="San Francisco International Airport (SFO), July 2026"><figcaption>San Francisco International Airport (SFO), July 2026</figcaption></figure>
 </div>
 {{< /rawhtml >}}
+
+{{< /plant-section >}}
+
+The tables below cover the plants in the living wall now, my house plants outside the wall, and the plants I no longer have (mostly killed), with what happened to each one. They have photos of each plant, plus a pencil-style botanical sketch of nearly every species in the living wall. The sketches were drawn by Claude, an AI model, partly from my photos so they match how each plant actually grows in the wall.
+
+To see where every plant in the living wall sits on the land-plant family tree, open my [Evo Tree Viewer with the living wall highlighted](/evotree/?preset=wall).
+
+{{< plant-catalog >}}

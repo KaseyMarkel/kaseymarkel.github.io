@@ -16,8 +16,8 @@
 - row: "Bottom row"
   common: "Pothos"
   latin: "Epipremnum aureum"
-  notes: "Trailing vine, glossy heart-shaped leaves. Second photo: a big mature leaf, Dec 2026."
-  photos: [/img/living-wall/plant1.jpg, /img/living-wall/pothos-mature-leaf.jpg]
+  notes: "Trailing vine, glossy heart-shaped leaves. Second photo: a big mature leaf, Dec 2026. Third photo: the new pothos queen, later the same month."
+  photos: [/img/living-wall/plant1.jpg, /img/living-wall/pothos-mature-leaf.jpg, /img/living-wall/pothos-queen.jpg]
   drawing: /img/living-wall/drawings/pothos.jpg
 
 - row: "Bottom row"
@@ -196,3 +196,9 @@
   notes: "New addition, Dec 2026. Green leaves heavily splashed and veined with hot pink, tucked just under the top board. Looks like one of the red Aglaonema hybrids such as 'Red Valentine' rather than a Dieffenbachia."
   photos: [/img/living-wall/aglaonema.jpg]
   drawing: /img/living-wall/drawings/red-aglaonema.jpg
+
+- row: "Unrecorded"
+  common: "ZZ Plant"
+  latin: "Zamioculcas zamiifolia"
+  notes: "One group of propagated plants, with at least one member in the wall (first photo) and the rest in a pot outside it (second photo)."
+  photos: [/img/living-wall/zz-plant-wall.jpg, /img/living-wall/zz-plant.jpg]
