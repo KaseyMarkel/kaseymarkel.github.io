@@ -102,7 +102,7 @@
   captions: ["", "New leaves come in bronze", "Red underside", "Flower buds, July 5, 2026", "In flower, July 23, 2026", "August 16, 2026", "Sunburned red, April 2025", "The leaf rot, May 2026"]
   drawing: /img/living-wall/drawings/polka-dot-begonia.jpg
   growing: |
-    I got this as one leaf from a friend and currently have 4 or 5 plants' worth of it. It is a nice, happy plant and has grown a lot, but it seems to have some kind of pathogen living within it. My best guess is that it's a fungus or a virus. We tried 16S sequencing to see if we could find something, but couldn't figure out what was going on.
+    I got this as one leaf from a friend and currently have 4 or 5 plants' worth of it. It is a nice, happy plant and has grown a lot, but it seems to have some kind of pathogen living within it. My best guess is that it's a fungus or a virus. We tried 16S sequencing to see if we could find something, but couldn't figure out what was going on. That only picks up bacteria, which was our first guess, and we had 16S up and running easily. ITS for fungi, or some kind of untargeted sequencing for viruses, would be the next thing to try.
 
     Basically, what happens is that under almost all conditions, especially if the leaves are wet at all, the connection point between the petiole and the lamina starts rotting, and then the leaf abscises. This seems to be less of a problem with brighter light. I've upgraded this one from around 250 FC to more like 600 FC, but it's still an issue.
 
@@ -136,13 +136,15 @@
   latin: "Syngonium podophyllum 'Neon Robusta'"
   tags: ["ID to confirm"]
   notes: "A whole cluster of them. Probably 'Neon Robusta', going by the solid pink leaves that fade to green."
-  photos: [/img/living-wall/plant8.jpg, /img/living-wall/syngonium-pink.jpg]
-  captions: ["", "A pink leaf, Dec 2026"]
+  photos: [/img/living-wall/plant8.jpg, /img/living-wall/syngonium-pink.jpg, /img/living-wall/syngonium-thirsty.jpg]
+  captions: ["", "A pink leaf, Dec 2026", "Thirsty and wilting, May 2026"]
   drawing: /img/living-wall/drawings/syngonium.jpg
   growing: |
     I've had this for about 16 months; I got it from a friend. In higher light they produce much pinker leaves, and in lower light they're much greener. You can see some of the variation in leaf color here.
 
     I've been trying to get this to grow in climbing form with moss poles kept constantly wet by a capillary system. My initial moss poles didn't stay wet long enough, so I wrapped those with a lot more sphagnum and added the capillary system to keep them constantly damp. I think it's starting to do something. I have one of these on top of the living wall.
+
+    When it gets thirsty, it gets extremely wilty, but it recovers nicely.
 
 - row: "Row 3"
   common: "Heartleaf Philodendron"
@@ -151,7 +153,7 @@
   photos: [/img/living-wall/heartleaf-philodendron.jpg]
   drawing: /img/living-wall/drawings/heartleaf-philodendron.jpg
   growing: |
-    New leaves look pretty healthy, and they're starting to grow a decent amount. The leaves are a little bit bigger and a more interesting color, with kind of a red undertone. One of the heartleaf philodendrons inside the living wall has finally transitioned into climbing mode, and I think it's looking very nice.
+    I have several of these around, both in the living wall and out of it. The new leaves look pretty healthy, and they're starting to grow a decent amount. The leaves are a little bit bigger and a more interesting color, with kind of a red undertone. One of the heartleaf philodendrons inside the living wall has finally transitioned into climbing mode, and I think it's looking very nice.
 
 - row: "Row 3"
   common: "Tradescantia 'Nanouk'"
@@ -190,7 +192,7 @@
   qualifier: "(large bluish leaves)"
   latin: "Phlebodium aureum"
   tags: ["ID to confirm"]
-  notes: "Blue-green fronds. I also sometimes call it the rabbit's foot fern. I'm not sure which it is, but it does have a rabbit's-foot-like rhizome on the bottom."
+  notes: "Blue-green fronds. It's sometimes called the hare's-foot fern, and it has very fuzzy rhizomes on the bottom, as in the sketch."
   photos: [/img/living-wall/plant10.jpg]
   drawing: /img/living-wall/drawings/blue-star-fern.jpg
   growing: |
@@ -221,15 +223,17 @@
     I am in the weird situation where there's like 10 inches of blank, thin, spindly growth before it gets to the light, just because of where the canopy is in the wall. Maybe one day I'll address that, trim things back and get it more compact, or maybe I won't. Maybe this is an upside of it being in a living wall rather than a standalone pot.
 
 - row: "Row 6"
-  common: "Stara"
+  common: "Monstera"
   latin: "Monstera deliciosa"
   tags: ["ID to confirm"]
-  notes: "The only remaining monstera from my original batch of 3, which survived many months of almost zero light (<40 FC at daily peak) and consistent desiccation due to the soil pocket being too small for it. Earned her name through a Claude transcription error, and it's stuck. I've bought several products just for her, including Cal-mag foliar spray magnesium, Kelpak kelp biostimulant, two mini-water-pockets of sphagnum moss for aerial roots to increase water supply, and most recently added a new soil pocket to do the same. After 9 months of slow decline and no new leaves, she's finally recovering and starting to grow vigorously."
-  photos: [/img/living-wall/plant19.jpg, /img/living-wall/stara-monstera-mature-leaf.jpg]
+  notes: "The only remaining monstera from my original batch of 3, which survived many months of almost zero light (<40 FC at daily peak) and consistent desiccation due to the soil pocket being too small for it. I've bought several products just for it, including Cal-mag foliar spray magnesium, Kelpak kelp biostimulant, two mini-water-pockets of sphagnum moss for aerial roots to increase water supply, and most recently added a new soil pocket to do the same. After 9 months of slow decline and no new leaves, it's finally recovering and starting to grow vigorously."
+  photos: [/img/living-wall/plant19.jpg, /img/living-wall/monstera-mature-leaf.jpg]
   captions: ["", "A big mature leaf, Dec 2026"]
-  drawing: /img/living-wall/drawings/stara-monstera.jpg
+  drawing: /img/living-wall/drawings/monstera.jpg
   growing: |
-    Recently, I've trimmed down to only 2 or 3 plants per pot, which will hopefully get us more mature leaves. I've also had kind of constant thrips issues, but I think I'm finally moving past them, more or less. I'm also starting to support the stems with some structural supports, at least for the 2 on top of the living wall, and I think that is starting to give me some more mature leaves.
+    Recently, I've trimmed down to only 2 or 3 plants per pot, which will hopefully get us more mature leaves. I'm also starting to support the stems with some structural supports, at least for the 2 on top of the living wall, and I think that is starting to give me some more mature leaves.
+
+    All my Monsteras had thrips. I tried predatory mites of two different species as well as a decent amount of chemicals, both sprays and imidacloprid as a systemic, and I think I've basically resolved it at this point.
 
 - row: "Row 6"
   common: "Boston fern"
